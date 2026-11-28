@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T11:48:56.569Z",
+  "updated_at": "2026-11-28T15:55:26.117Z",
   "agents": [
     {
       "name": "v1-uurlijks",
@@ -732,8 +732,8 @@
         "day_key": "2026-11-28",
         "day_start_equity": 990.6608976597472,
         "equity_high": 1007.8896528741402,
-        "cycles": 308,
-        "last_cycle_at": "2026-11-28T11:05:19.843342+00:00",
+        "cycles": 312,
+        "last_cycle_at": "2026-11-28T15:05:54.374755+00:00",
         "halted": false,
         "halt_reason": null,
         "shadow_b": {
@@ -752,8 +752,8 @@
               "be_price": 1651.562255,
               "phase": 0,
               "shadow_stop": 1670,
-              "fav_price": 1643.15,
-              "mfe_r": 0.5840707964601674,
+              "fav_price": 1637.85,
+              "mfe_r": 0.8967551622418882,
               "mae_r": -0.3775811209439572,
               "shadow_exit": null
             }
@@ -1433,14 +1433,14 @@
         }
       },
       "last_cycle": {
-        "cycle": 308,
-        "at": "2026-11-28T11:05:19.843342+00:00",
-        "equity": 994.31,
-        "day_pnl_pct": 0.37,
+        "cycle": 312,
+        "at": "2026-11-28T15:05:54.374755+00:00",
+        "equity": 993.05,
+        "day_pnl_pct": 0.24,
         "open_positions": 1,
         "events": [],
-        "market_view": "De markt vertoont een duidelijke dalende trend voor BTC en ETH, met RSI-waarden in de oversold zone (BTC: 32.4, ETH: 36.3) maar nog niet extreem. SOL is zijwaarts met een neutrale RSI (46.8). Het sentiment is 'Extreme Fear' (10/100), wat vaak een contrair signaal kan zijn, maar de techniek en trend wijzen vooralsnog op verdere daling. De open ETH short-prestatie is positief (+2.97 uPnL) en bevestigt de thesis. BTC en ETH liggen onder zowel SMA20 als SMA50, wat de bearish setup versterkt. SOL toont geen duidelijke trendbreuk.",
-        "report_markdown": "# Hyperliquid Trading Agent - cyclusrapport\n\n**Tijd:** 2026-11-28T11:05:19.843342+00:00 | **Modus:** paper | **Model:** mistral-medium-latest | **Profiel:** balanced | **Cyclus:** 308\n\n## Markt\n\n| Coin | Prijs | 24u | Trend | RSI | Funding | Max lev |\n|---|---|---|---|---|---|---|\n| BTC | 59.130 | -4.03% | dalend | 32.4 | -2.52711e-05 | 40 |\n| ETH | 1.643 | -4.83% | dalend | 36.3 | 5.5249e-06 | 25 |\n| SOL | 70,61 | -3.58% | zijwaarts | 46.8 | -1.383e-05 | 20 |\n\n## Sentiment\n\nFear & Greed Index: **10/100** (Extreme Fear), 1d -2,00, 7d -2,00.\n\n## Nieuws (laatste ~48 uur)\n\nSamenvatting: **neutraal** (gem. score -0.1, 1 positief / 2 negatief / 7 neutraal).\n\n| Kop | Bron | Sentiment |\n|---|---|---|\n| ASEAN+3 agrees on initiative to explore crypto payments cooperation | cointelegraph | neutraal |\n| Binance plans Asia hub in Bhutan, receives preliminary approval | cointelegraph | positief |\n| Here’s what happened in crypto today | cointelegraph | neutraal |\n| OpenAI Turns the Tables on Apple With Its Own Trade-Secret Theft Claims | decrypt | negatief |\n| Franklin Templeton makes room for HYPE in crypto index ETF | cointelegraph | neutraal |\n| Could AI Break Bitcoin? Not Yet, Research Firm K33 Says | decrypt | neutraal |\n| 4 Scary Bitcoin Charts That Suggest This Bear Market Is Different | decrypt | negatief |\n| Bitcoin whales pile into BTC despite shrinking profit cushion | cointelegraph | neutraal |\n| $7 Billion in Bitcoin Options Just Expired: Here’s What It Means | decrypt | neutraal |\n| Hackers Hit US Air Force Cloud System Running Air-Defense and Munitions Data | decrypt | neutraal |\n\n## Account (paper)\n\n- **Vrije balans:** 892,18 USD | **Equity:** 994,31 USD | **Dagresultaat:** +0.37%\n- **Gerealiseerd totaal:** +1,54 USD | **Fees betaald:** 10,20 USD | **Posities open:** 1\n\n## Prestatieverleden (leren van trades)\n\n- **Gesloten trades:** 24 | **Win-rate:** 46% | **Netto resultaat:** +6,99 USD (excl. fees, fees totaal 10,20 USD)\n- **Exits:** 19x model-close, 4x stop-loss, 1x take-profit | verliesreeks nu: 0, langste: 6\n**Lessen voor volgende trades:**\n- long-trades hebben tot nu toe netto verlies opgeleverd (11 trades, -2,07 USD): vraag een sterker bevestigd signaal voordat je weer long opent.\n\n| Coin | Richting | Size | Entry | Lev | Marge | Liq ~ | uPnL | SL | TP |\n|---|---|---|---|---|---|---|---|---|---|\n| ETH | short | 0,2999 | 1.653 | 5x | 99,16 | 1.951 | +2,97 | 1670.0 | 1630.0 |\n\n## Shadow-exitladder (Upgrade B, meekijkend)\n\n*R-gebaseerd exit-systeem in test: logt wat de ladder zou doen (BE-lock op +1R, trailing vanaf +2R) zonder iets uit te voeren. Het model ziet deze data bewust niet, zodat de vergelijking zuiver blijft.*\n\n| Coin | Richting | R nu | MFE-R | MAE-R | Fase | Shadow-SL | Status |\n|---|---|---|---|---|---|---|---|\n| ETH | short | 0,58 | 0,58 | -0,38 | initieel | 1.670 | ladder actief |\n\n- **Vergelijking tot nu toe:** 1 vergeleken trades: echte exits -0.23 R vs ladder +0.17 R (**delta +0.40 R** voor de ladder), 19 gejounnaalde trades totaal.\n- Laatste schaduwevents: track-open ETH; track-close ETH; track-open ETH\n## Beslissingen\n\n**Marktbeeld:** De markt vertoont een duidelijke dalende trend voor BTC en ETH, met RSI-waarden in de oversold zone (BTC: 32.4, ETH: 36.3) maar nog niet extreem. SOL is zijwaarts met een neutrale RSI (46.8). Het sentiment is 'Extreme Fear' (10/100), wat vaak een contrair signaal kan zijn, maar de techniek en trend wijzen vooralsnog op verdere daling. De open ETH short-prestatie is positief (+2.97 uPnL) en bevestigt de thesis. BTC en ETH liggen onder zowel SMA20 als SMA50, wat de bearish setup versterkt. SOL toont geen duidelijke trendbreuk.\n\nDe dalende trend voor BTC en ETH blijft intact, met prijs onder beide SMA's en RSI in oversold maar niet extreem. De open ETH short presteert goed en de thesis blijft geldig. SOL is neutraal en toont geen sterke setup. Geen nieuwe posities openen in BTC of SOL door gebrek aan bevestigde entry (BTC: RSI nog niet extreem oversold, SOL: zijwaarts). De ETH short wordt aangehouden zolang de trend en RSI de thesis ondersteunen. Geen actie voor SOL door gebrek aan duidelijke richting.\n\n**Uitgevoerd door de engine:**\n\n- geen acties deze cyclus\n\n**Belangrijkste risico's:**\n\n- Mogelijke omkering door Extreme Fear sentiment (contrair signaal)\n- Funding rates voor BTC zijn negatief (-0.000025), wat short-posities kan belasten\n- RSI-waarden naderen oversold, wat een bounce kan triggeren\n- Nieuwsstroom is neutraal, maar negatieve koppen (bv. '4 Scary Bitcoin Charts') kunnen de markt verder onder druk zetten\n\n---\n*Paper-simulatie op basis van publieke Hyperliquid-data. Geen financieel advies; heuristische liquidatie- en fee-benadering, geen funding-simulatie.*"
+        "market_view": "De markt vertoont een zijwaarts tot licht dalende trend met Extreme Fear sentiment (10/100). BTC en ETH liggen onder hun SMA20 en SMA50, wat op zwakte duidt, maar de RSI-waarden (BTC: 36.4, ETH: 38.7) zijn nog niet extreem oversold. SOL toont een zijwaartse trend met een neutrale RSI (47.5). De open ETH short-prestatie is positief (+1.71 USD uPnL) en de thesis (dalende trend) blijft intact. Er is geen dringende reden om de huidige positie te sluiten, maar nieuwe entries vereisen voorzichtigheid door het lage sentiment en de gemengde technische signalen.",
+        "report_markdown": "# Hyperliquid Trading Agent - cyclusrapport\n\n**Tijd:** 2026-11-28T15:05:54.374755+00:00 | **Modus:** paper | **Model:** mistral-medium-latest | **Profiel:** balanced | **Cyclus:** 312\n\n## Markt\n\n| Coin | Prijs | 24u | Trend | RSI | Funding | Max lev |\n|---|---|---|---|---|---|---|\n| BTC | 59.302 | -0.57% | zijwaarts | 36.4 | 8.464e-07 | 40 |\n| ETH | 1.647 | -0.73% | dalend | 38.7 | 1.25e-05 | 25 |\n| SOL | 70,52 | -1.20% | zijwaarts | 47.5 | 5.67e-07 | 20 |\n\n## Sentiment\n\nFear & Greed Index: **10/100** (Extreme Fear), 1d -2,00, 7d -2,00.\n\n## Nieuws (laatste ~48 uur)\n\nSamenvatting: **neutraal** (gem. score -0.1, 1 positief / 2 negatief / 7 neutraal).\n\n| Kop | Bron | Sentiment |\n|---|---|---|\n| Russia Is Turning Pigeons Into Cyborg Drones—and You Can Now Hire Them | decrypt | neutraal |\n| Here’s what happened in crypto today | cointelegraph | neutraal |\n| Justin Sun calls for Trump family-linked WLFI token to be delisted | cointelegraph | neutraal |\n| ASEAN+3 agrees on initiative to explore crypto payments cooperation | cointelegraph | neutraal |\n| Binance plans Asia hub in Bhutan, receives preliminary approval | cointelegraph | positief |\n| OpenAI Turns the Tables on Apple With Its Own Trade-Secret Theft Claims | decrypt | negatief |\n| Franklin Templeton makes room for HYPE in crypto index ETF | cointelegraph | neutraal |\n| Could AI Break Bitcoin? Not Yet, Research Firm K33 Says | decrypt | neutraal |\n| 4 Scary Bitcoin Charts That Suggest This Bear Market Is Different | decrypt | negatief |\n| Bitcoin whales pile into BTC despite shrinking profit cushion | cointelegraph | neutraal |\n\n## Account (paper)\n\n- **Vrije balans:** 892,18 USD | **Equity:** 993,05 USD | **Dagresultaat:** +0.24%\n- **Gerealiseerd totaal:** +1,54 USD | **Fees betaald:** 10,20 USD | **Posities open:** 1\n\n## Prestatieverleden (leren van trades)\n\n- **Gesloten trades:** 24 | **Win-rate:** 46% | **Netto resultaat:** +6,99 USD (excl. fees, fees totaal 10,20 USD)\n- **Exits:** 19x model-close, 4x stop-loss, 1x take-profit | verliesreeks nu: 0, langste: 6\n**Lessen voor volgende trades:**\n- long-trades hebben tot nu toe netto verlies opgeleverd (11 trades, -2,07 USD): vraag een sterker bevestigd signaal voordat je weer long opent.\n\n| Coin | Richting | Size | Entry | Lev | Marge | Liq ~ | uPnL | SL | TP |\n|---|---|---|---|---|---|---|---|---|---|\n| ETH | short | 0,2999 | 1.653 | 5x | 99,16 | 1.951 | +1,71 | 1670.0 | 1630.0 |\n\n## Shadow-exitladder (Upgrade B, meekijkend)\n\n*R-gebaseerd exit-systeem in test: logt wat de ladder zou doen (BE-lock op +1R, trailing vanaf +2R) zonder iets uit te voeren. Het model ziet deze data bewust niet, zodat de vergelijking zuiver blijft.*\n\n| Coin | Richting | R nu | MFE-R | MAE-R | Fase | Shadow-SL | Status |\n|---|---|---|---|---|---|---|---|\n| ETH | short | 0,34 | 0,90 | -0,38 | initieel | 1.670 | ladder actief |\n\n- **Vergelijking tot nu toe:** 1 vergeleken trades: echte exits -0.23 R vs ladder +0.17 R (**delta +0.40 R** voor de ladder), 19 gejounnaalde trades totaal.\n- Laatste schaduwevents: track-open ETH; track-close ETH; track-open ETH\n## Beslissingen\n\n**Marktbeeld:** De markt vertoont een zijwaarts tot licht dalende trend met Extreme Fear sentiment (10/100). BTC en ETH liggen onder hun SMA20 en SMA50, wat op zwakte duidt, maar de RSI-waarden (BTC: 36.4, ETH: 38.7) zijn nog niet extreem oversold. SOL toont een zijwaartse trend met een neutrale RSI (47.5). De open ETH short-prestatie is positief (+1.71 USD uPnL) en de thesis (dalende trend) blijft intact. Er is geen dringende reden om de huidige positie te sluiten, maar nieuwe entries vereisen voorzichtigheid door het lage sentiment en de gemengde technische signalen.\n\nDe huidige ETH short (entry 1653.05, SL 1670.0, TP 1630.0) presteert goed en de dalende trend (prijs onder SMA20/SMA50, RSI 38.7) blijft geldig. Geen actie nodig voor ETH. Voor BTC en SOL ontbreken duidelijke bevestigde signalen voor een nieuwe entry: BTC's RSI is laag maar niet extreem, en SOL's trend is neutraal. Het prestatieverleden toont dat short-trades (met name ETH en SOL) beter presteren dan longs, maar de win-rate is laag (46%). Geen nieuwe posities openen totdat er een sterker bevestigd signaal is (bv. RSI < 30 + prijs onder SMA's + negatief nieuws).\n\n**Uitgevoerd door de engine:**\n\n- geen acties deze cyclus\n\n**Belangrijkste risico's:**\n\n- Extreme Fear sentiment (10/100) kan leiden tot paniekverkopen of een plotselinge rebound.\n- BTC en ETH liggen dicht bij hun SMA20/SMA50, wat een mogelijke trendomkering kan signaleren.\n- Open ETH short heeft een smalle marge (liquidatie ~1950.599), wat risico met zich meebrengt bij een sterke stijging.\n- Dagverlieslimiet (5%) is nog niet bereikt, maar de account heeft beperkte vrije balans (892.18 USD) voor nieuwe posities.\n\n---\n*Paper-simulatie op basis van publieke Hyperliquid-data. Geen financieel advies; heuristische liquidatie- en fee-benadering, geen funding-simulatie.*"
       }
     },
     {
@@ -1517,8 +1517,8 @@
         "day_key": "2026-11-28",
         "day_start_equity": 1000,
         "equity_high": 1002.8434044993968,
-        "cycles": 108,
-        "last_cycle_at": "2026-11-28T11:47:38.571658+00:00",
+        "cycles": 126,
+        "last_cycle_at": "2026-11-28T15:51:36.360266+00:00",
         "halted": false,
         "halt_reason": null,
         "shadow_b": {
@@ -1605,14 +1605,14 @@
         }
       },
       "last_cycle": {
-        "cycle": 108,
-        "at": "2026-11-28T11:47:38.571658+00:00",
+        "cycle": 126,
+        "at": "2026-11-28T15:51:36.360266+00:00",
         "equity": 996.75,
         "day_pnl_pct": -0.33,
         "open_positions": 0,
         "events": [],
-        "market_view": "De markt vertoont een duidelijke neerwaartse trend voor BTC en ETH, met RSI-waarden in oversold gebied (BTC: 32.7, ETH: 36.9) maar nog geen duidelijke omkeersignalen. SOL beweegt zijwaarts met een neutrale RSI (49.1). De Fear & Greed Index staat op 10 (Extreme Fear), wat wijst op paniek in de markt. Het nieuws is overwegend neutraal met een lichte negatieve bias. De account heeft een verliesreeks van 2 trades op SOL (long), wat wijst op een verkeerde inschatting van de opwaartse trend in SOL. Geen open posities op dit moment.",
-        "report_markdown": "# Hyperliquid Trading Agent - cyclusrapport\n\n**Tijd:** 2026-11-28T11:47:38.571658+00:00 | **Modus:** paper | **Model:** mistral-medium-latest | **Profiel:** balanced | **Cyclus:** 108\n\n## Markt\n\n| Coin | Prijs | 24u | Trend | RSI | Funding | Max lev |\n|---|---|---|---|---|---|---|\n| BTC | 59.172 | -4.04% | dalend | 32.7 | -1.62394e-05 | 40 |\n| ETH | 1.646 | -4.67% | dalend | 36.9 | 3.6973e-06 | 25 |\n| SOL | 70,88 | -3.18% | zijwaarts | 49.1 | -1.048e-05 | 20 |\n\n## Sentiment\n\nFear & Greed Index: **10/100** (Extreme Fear), 1d -2,00, 7d -2,00.\n\n## Nieuws (laatste ~48 uur)\n\nSamenvatting: **neutraal** (gem. score -0.1, 1 positief / 2 negatief / 7 neutraal).\n\n| Kop | Bron | Sentiment |\n|---|---|---|\n| ASEAN+3 agrees on initiative to explore crypto payments cooperation | cointelegraph | neutraal |\n| Binance plans Asia hub in Bhutan, receives preliminary approval | cointelegraph | positief |\n| Here’s what happened in crypto today | cointelegraph | neutraal |\n| OpenAI Turns the Tables on Apple With Its Own Trade-Secret Theft Claims | decrypt | negatief |\n| Franklin Templeton makes room for HYPE in crypto index ETF | cointelegraph | neutraal |\n| Could AI Break Bitcoin? Not Yet, Research Firm K33 Says | decrypt | neutraal |\n| 4 Scary Bitcoin Charts That Suggest This Bear Market Is Different | decrypt | negatief |\n| Bitcoin whales pile into BTC despite shrinking profit cushion | cointelegraph | neutraal |\n| $7 Billion in Bitcoin Options Just Expired: Here’s What It Means | decrypt | neutraal |\n| Hackers Hit US Air Force Cloud System Running Air-Defense and Munitions Data | decrypt | neutraal |\n\n## Account (paper)\n\n- **Vrije balans:** 996,75 USD | **Equity:** 996,75 USD | **Dagresultaat:** -0.33%\n- **Gerealiseerd totaal:** -2,35 USD | **Fees betaald:** 0,90 USD | **Posities open:** 0\n\n## Prestatieverleden (leren van trades)\n\n- **Gesloten trades:** 2 | **Win-rate:** 0% | **Netto resultaat:** -2,36 USD (excl. fees, fees totaal 0,90 USD)\n- **Exits:** 2x model-close | verliesreeks nu: 2, langste: 2\n\n## Shadow-exitladder (Upgrade B, meekijkend)\n\n*R-gebaseerd exit-systeem in test: logt wat de ladder zou doen (BE-lock op +1R, trailing vanaf +2R) zonder iets uit te voeren. Het model ziet deze data bewust niet, zodat de vergelijking zuiver blijft.*\n\n- Nog geen volledig vergeleken trades (2 gejournalaal; de vergelijking vult zich zodra ladder- en echte exit samenkomen).\n- Laatste schaduwevents: track-close SOL; track-open SOL; track-close SOL\n## Beslissingen\n\n**Marktbeeld:** De markt vertoont een duidelijke neerwaartse trend voor BTC en ETH, met RSI-waarden in oversold gebied (BTC: 32.7, ETH: 36.9) maar nog geen duidelijke omkeersignalen. SOL beweegt zijwaarts met een neutrale RSI (49.1). De Fear & Greed Index staat op 10 (Extreme Fear), wat wijst op paniek in de markt. Het nieuws is overwegend neutraal met een lichte negatieve bias. De account heeft een verliesreeks van 2 trades op SOL (long), wat wijst op een verkeerde inschatting van de opwaartse trend in SOL. Geen open posities op dit moment.\n\nGeen overtuigende long- of short-setups op basis van de huidige data. BTC en ETH zijn in een dalende trend met oversold RSI, maar zonder duidelijke omkeersignalen (bv. bullish divergences of steunniveaus). SOL beweegt zijwaarts maar heeft recent verliesgevende long-trades gegenereerd, wat wijst op voorzichtigheid. De extreme fear in de markt kan leiden tot verdere dalingen of een rebound, maar zonder duidelijke bevestiging (bv. volume-toename bij steun) is het risico te hoog. De accountstatus (verliesreeks, geen open posities) en risicoregels (max 10% marge per trade, max 5x leverage) beperken de actiemogelijkheden verder. Afwachten op betere setups.\n\n**Uitgevoerd door de engine:**\n\n- geen acties deze cyclus\n\n**Belangrijkste risico's:**\n\n- Verder dalende markt door macro-economische onzekerheid of negatief nieuws\n- False breakouts in oversold condities (BTC/ETH)\n- Lage liquiditeit in het weekend kan tot grotere spreads leiden\n- Verliesreeks kan leiden tot gehalveerde marge-limiet bij volgende verlies\n\n---\n*Paper-simulatie op basis van publieke Hyperliquid-data. Geen financieel advies; heuristische liquidatie- en fee-benadering, geen funding-simulatie.*"
+        "market_view": "De markt vertoont een zijwaarts tot licht dalende trend met een Fear & Greed Index op 10 (Extreme Fear). BTC en ETH handelen onder hun SMA20 en SMA50, wat op zwakte duidt, terwijl SOL net boven zijn SMA50 blijft maar onder de SMA20. RSI-waarden voor BTC (39.1) en ETH (39.6) zijn in oversold gebied, wat een mogelijke bodemvorming suggereert, maar de dalende trend en negatieve sentiment (2 negatieve nieuwsitems) weegt zwaarder. Het account heeft een verliesreeks van 2 (SOL long) en de equity is onveranderd (geen open posities).",
+        "report_markdown": "# Hyperliquid Trading Agent - cyclusrapport\n\n**Tijd:** 2026-11-28T15:51:36.360266+00:00 | **Modus:** paper | **Model:** mistral-medium-latest | **Profiel:** balanced | **Cyclus:** 126\n\n## Markt\n\n| Coin | Prijs | 24u | Trend | RSI | Funding | Max lev |\n|---|---|---|---|---|---|---|\n| BTC | 59.498 | -0.99% | zijwaarts | 39.1 | 1.4473e-06 | 40 |\n| ETH | 1.650 | -1.29% | dalend | 39.6 | 1.25e-05 | 25 |\n| SOL | 70,68 | -1.96% | zijwaarts | 48.9 | 5.6123e-06 | 20 |\n\n## Sentiment\n\nFear & Greed Index: **10/100** (Extreme Fear), 1d -2,00, 7d -2,00.\n\n## Nieuws (laatste ~48 uur)\n\nSamenvatting: **neutraal** (gem. score -0.1, 1 positief / 2 negatief / 7 neutraal).\n\n| Kop | Bron | Sentiment |\n|---|---|---|\n| Russia Is Turning Pigeons Into Cyborg Drones—and You Can Now Hire Them | decrypt | neutraal |\n| Here’s what happened in crypto today | cointelegraph | neutraal |\n| Justin Sun calls for Trump family-linked WLFI token to be delisted | cointelegraph | neutraal |\n| ASEAN+3 agrees on initiative to explore crypto payments cooperation | cointelegraph | neutraal |\n| Binance plans Asia hub in Bhutan, receives preliminary approval | cointelegraph | positief |\n| OpenAI Turns the Tables on Apple With Its Own Trade-Secret Theft Claims | decrypt | negatief |\n| Franklin Templeton makes room for HYPE in crypto index ETF | cointelegraph | neutraal |\n| Could AI Break Bitcoin? Not Yet, Research Firm K33 Says | decrypt | neutraal |\n| 4 Scary Bitcoin Charts That Suggest This Bear Market Is Different | decrypt | negatief |\n| Bitcoin whales pile into BTC despite shrinking profit cushion | cointelegraph | neutraal |\n\n## Account (paper)\n\n- **Vrije balans:** 996,75 USD | **Equity:** 996,75 USD | **Dagresultaat:** -0.33%\n- **Gerealiseerd totaal:** -2,35 USD | **Fees betaald:** 0,90 USD | **Posities open:** 0\n\n## Prestatieverleden (leren van trades)\n\n- **Gesloten trades:** 2 | **Win-rate:** 0% | **Netto resultaat:** -2,36 USD (excl. fees, fees totaal 0,90 USD)\n- **Exits:** 2x model-close | verliesreeks nu: 2, langste: 2\n\n## Shadow-exitladder (Upgrade B, meekijkend)\n\n*R-gebaseerd exit-systeem in test: logt wat de ladder zou doen (BE-lock op +1R, trailing vanaf +2R) zonder iets uit te voeren. Het model ziet deze data bewust niet, zodat de vergelijking zuiver blijft.*\n\n- Nog geen volledig vergeleken trades (2 gejournalaal; de vergelijking vult zich zodra ladder- en echte exit samenkomen).\n- Laatste schaduwevents: track-close SOL; track-open SOL; track-close SOL\n## Beslissingen\n\n**Marktbeeld:** De markt vertoont een zijwaarts tot licht dalende trend met een Fear & Greed Index op 10 (Extreme Fear). BTC en ETH handelen onder hun SMA20 en SMA50, wat op zwakte duidt, terwijl SOL net boven zijn SMA50 blijft maar onder de SMA20. RSI-waarden voor BTC (39.1) en ETH (39.6) zijn in oversold gebied, wat een mogelijke bodemvorming suggereert, maar de dalende trend en negatieve sentiment (2 negatieve nieuwsitems) weegt zwaarder. Het account heeft een verliesreeks van 2 (SOL long) en de equity is onveranderd (geen open posities).\n\nGeen duidelijke bullish setup in de huidige marktomstandigheden. BTC en ETH zijn technisch zwak (onder SMA20/50, RSI < 40) en het sentiment is extreem negatief. SOL toont enige veerkracht (boven SMA50), maar de vorige SOL long-trades resulteerden in verlies door te vroeg in te stappen op een vermeende opwaartse trend die niet doorzette. Geen actie is de veiligste keuze totdat er een duidelijke ommekeer in trend of sentiment zichtbaar is. De verliesreeks van 2 en de regels (geen nieuwe entry na stop-type exit, halvering marge-limiet bij 3+ verliesreeks) bevestigen voorzichtigheid.\n\n**Uitgevoerd door de engine:**\n\n- geen acties deze cyclus\n\n**Belangrijkste risico's:**\n\n- Dalende trend in BTC/ETH met RSI in oversold (mogelijke valse bodemsignalen)\n- Extreme Fear sentiment kan leiden tot paniekverkopen\n- Verliesreeks in SOL long-trades duidt op onjuiste timing of thesis\n- Funding rates zijn positief (longs betalen shorts), wat short-druk kan versterken\n\n---\n*Paper-simulatie op basis van publieke Hyperliquid-data. Geen financieel advies; heuristische liquidatie- en fee-benadering, geen funding-simulatie.*"
       }
     },
     {
@@ -1632,8 +1632,8 @@
         "day_key": "2026-11-28",
         "day_start_equity": 1000,
         "equity_high": 1000,
-        "cycles": 2,
-        "last_cycle_at": "2026-11-28T08:05:00.851021+00:00",
+        "cycles": 3,
+        "last_cycle_at": "2026-11-28T12:05:01.008950+00:00",
         "halted": false,
         "halt_reason": null,
         "shadow_b": {
@@ -1646,21 +1646,14 @@
         }
       },
       "last_cycle": {
-        "cycle": 2,
-        "at": "2026-11-28T08:05:00.851021+00:00",
+        "cycle": 3,
+        "at": "2026-11-28T12:05:01.008950+00:00",
         "equity": 1000,
         "day_pnl_pct": 0,
         "open_positions": 0,
-        "events": [
-          {
-            "type": "rejected",
-            "coin": "SOL",
-            "action": "open",
-            "reason": "hard_risk_rules: R:R 1.89 onder minimum 2.5"
-          }
-        ],
-        "market_view": "De markt vertoont een duidelijke neerwaartse druk met BTC, ETH, AVAX en LINK allemaal in het rood over 24u. De Fear & Greed Index staat op 10 (Extreme Fear), wat wijst op oververkochte omstandigheden. Technisch gezien zijn AVAX, ETH en BTC onder hun SMA20 en SMA50 gezakt, wat een bearish signaal is. SOL is de enige coin met een stijgende trend (RSI 51.4, boven SMA20/SMA50) en een relatief neutrale 24u-verandering (-2.88%). Het nieuws is overwegend neutraal met lichte negatieve ondertoon, maar geen structurele game-changers. Geen open posities, dus focus op potentiële entries met de hoofdtrend mee of op oversold bounces met sterke bevestiging.",
-        "report_markdown": "# Hyperliquid Swing Trading Agent - cyclusrapport\n\n**Tijd:** 2026-11-28T08:05:00.851021+00:00 | **Modus:** paper | **Model:** mistral-medium-latest | **Profiel:** balanced | **Cyclus:** 2\n\n## Markt\n\n| Coin | Prijs | 24u | Trend | RSI | Funding | Max lev |\n|---|---|---|---|---|---|---|\n| AVAX | 6,53 | -3.56% | dalend | 40.9 | -2.79517e-05 | 10 |\n| BTC | 59.738 | -3.43% | zijwaarts | 37.3 | -1.126e-07 | 40 |\n| ETH | 1.656 | -4.56% | dalend | 38.9 | -7.2401e-06 | 25 |\n| LINK | 9,17 | -4.43% | zijwaarts | 48.9 | 1.25e-05 | 10 |\n| SOL | 71,14 | -2.88% | stijgend | 51.4 | -3.8406e-06 | 20 |\n\n## Sentiment\n\nFear & Greed Index: **10/100** (Extreme Fear), 1d -2,00, 7d -2,00.\n\n## Nieuws (laatste ~48 uur)\n\nSamenvatting: **neutraal** (gem. score -0.1, 1 positief / 2 negatief / 7 neutraal).\n\n| Kop | Bron | Sentiment |\n|---|---|---|\n| Binance receives in-principle approval, plans Asia hub in Bhutan | cointelegraph | positief |\n| Here’s what happened in crypto today | cointelegraph | neutraal |\n| OpenAI Turns the Tables on Apple With Its Own Trade-Secret Theft Claims | decrypt | negatief |\n| Franklin Templeton makes room for HYPE in crypto index ETF | cointelegraph | neutraal |\n| Could AI Break Bitcoin? Not Yet, Research Firm K33 Says | decrypt | neutraal |\n| 4 Scary Bitcoin Charts That Suggest This Bear Market Is Different | decrypt | negatief |\n| Bitcoin whales pile into BTC despite shrinking profit cushion | cointelegraph | neutraal |\n| $7 Billion in Bitcoin Options Just Expired: Here’s What It Means | decrypt | neutraal |\n| Hackers Hit US Air Force Cloud System Running Air-Defense and Munitions Data | decrypt | neutraal |\n| China sets March 2027 rollout for blockchain identity regulations | cointelegraph | neutraal |\n\n## Account (paper)\n\n- **Vrije balans:** 1.000,00 USD | **Equity:** 1.000,00 USD | **Dagresultaat:** +0.00%\n- **Gerealiseerd totaal:** 0,00 USD | **Fees betaald:** 0,00 USD | **Posities open:** 0\n\n## Beslissingen\n\n**Marktbeeld:** De markt vertoont een duidelijke neerwaartse druk met BTC, ETH, AVAX en LINK allemaal in het rood over 24u. De Fear & Greed Index staat op 10 (Extreme Fear), wat wijst op oververkochte omstandigheden. Technisch gezien zijn AVAX, ETH en BTC onder hun SMA20 en SMA50 gezakt, wat een bearish signaal is. SOL is de enige coin met een stijgende trend (RSI 51.4, boven SMA20/SMA50) en een relatief neutrale 24u-verandering (-2.88%). Het nieuws is overwegend neutraal met lichte negatieve ondertoon, maar geen structurele game-changers. Geen open posities, dus focus op potentiële entries met de hoofdtrend mee of op oversold bounces met sterke bevestiging.\n\nGeen open posities, dus we zoeken naar high-probability setups. SOL is de enige coin met een opwaartse trend (4h-structuur: prijs boven SMA20/SMA50, RSI neutraal). De laatste 24 closes laten een duidelijke opwaartse swing zien met een pullback naar ~71.14, wat een goede entry-kans biedt voor een long met de trend. AVAX, ETH en BTC zijn in een dalende trend, maar de RSI waarden (40.9, 38.9, 37.3) duiden op oversold condities. Echter, zonder duidelijke omkeersignalen (bv. bullish divergences of breuk boven SMA20) is een short nog steeds de veiligere kant. LINK is zijwaarts met RSI 48.9, geen duidelijke setup. Geen posities openen tegen de hoofdtrend in zonder zware bevestiging. SOL long is de meest aantrekkelijke optie.\n\n**Uitgevoerd door de engine:**\n\n- GEWEIGERD open SOL: hard_risk_rules: R:R 1.89 onder minimum 2.5\n\n**Belangrijkste risico's:**\n\n- Macro-economische onzekerheid (bv. FED-beleid) kan de hele crypto-markt verder onder druk zetten.\n- Negatief nieuws (bv. regulatoire acties of beveiligingsincidenten) kan leiden tot plotselinge verkopen.\n- Oversold condities in AVAX/ETH/BTC kunnen leiden tot een short squeeze, wat een short-positie ongunstig beïnvloedt.\n- SOL's opwaartse trend kan breken als de prijs onder SMA20 (70.9356) zakt.\n\n---\n*Paper-simulatie op basis van publieke Hyperliquid-data. Geen financieel advies; heuristische liquidatie- en fee-benadering, geen funding-simulatie.*"
+        "events": [],
+        "market_view": "De markt vertoont een duidelijke dalende trend op AVAX en ETH, met RSI-waarden onder 45 (oversold maar nog niet extreem). BTC en SOL zijn zijwaarts met lichte daling, terwijl LINK een neutrale RSI heeft. De Fear & Greed Index staat op 10 (Extreme Fear), wat kan wijzen op een mogelijke bodemvorming, maar de techniek (SMA20 onder SMA50 voor AVAX/ETH) bevestigt nog geen omkering. Funding rates zijn overwegend negatief (bearish sentiment), behalve voor ETH en LINK. Geen open posities, dus focus op nieuwe entries met de swing-stijl: wachten op bevestiging van een trendomkering of instappen in de bestaande trend met een terugtest.",
+        "report_markdown": "# Hyperliquid Swing Trading Agent - cyclusrapport\n\n**Tijd:** 2026-11-28T12:05:01.008950+00:00 | **Modus:** paper | **Model:** mistral-medium-latest | **Profiel:** balanced | **Cyclus:** 3\n\n## Markt\n\n| Coin | Prijs | 24u | Trend | RSI | Funding | Max lev |\n|---|---|---|---|---|---|---|\n| AVAX | 6,50 | -4.65% | dalend | 41.2 | -9.832e-06 | 10 |\n| BTC | 59.272 | -3.80% | zijwaarts | 36.1 | -1.1508e-06 | 40 |\n| ETH | 1.650 | -4.17% | dalend | 39.6 | 1.25e-05 | 25 |\n| LINK | 9,15 | -4.04% | zijwaarts | 49.7 | 4.2919e-06 | 10 |\n| SOL | 70,98 | -3.01% | zijwaarts | 51.6 | -4.6381e-06 | 20 |\n\n## Sentiment\n\nFear & Greed Index: **10/100** (Extreme Fear), 1d -2,00, 7d -2,00.\n\n## Nieuws (laatste ~48 uur)\n\nSamenvatting: **neutraal** (gem. score -0.1, 1 positief / 2 negatief / 7 neutraal).\n\n| Kop | Bron | Sentiment |\n|---|---|---|\n| ASEAN+3 agrees on initiative to explore crypto payments cooperation | cointelegraph | neutraal |\n| Binance plans Asia hub in Bhutan, receives preliminary approval | cointelegraph | positief |\n| Here’s what happened in crypto today | cointelegraph | neutraal |\n| OpenAI Turns the Tables on Apple With Its Own Trade-Secret Theft Claims | decrypt | negatief |\n| Franklin Templeton makes room for HYPE in crypto index ETF | cointelegraph | neutraal |\n| Could AI Break Bitcoin? Not Yet, Research Firm K33 Says | decrypt | neutraal |\n| 4 Scary Bitcoin Charts That Suggest This Bear Market Is Different | decrypt | negatief |\n| Bitcoin whales pile into BTC despite shrinking profit cushion | cointelegraph | neutraal |\n| $7 Billion in Bitcoin Options Just Expired: Here’s What It Means | decrypt | neutraal |\n| Hackers Hit US Air Force Cloud System Running Air-Defense and Munitions Data | decrypt | neutraal |\n\n## Account (paper)\n\n- **Vrije balans:** 1.000,00 USD | **Equity:** 1.000,00 USD | **Dagresultaat:** +0.00%\n- **Gerealiseerd totaal:** 0,00 USD | **Fees betaald:** 0,00 USD | **Posities open:** 0\n\n## Beslissingen\n\n**Marktbeeld:** De markt vertoont een duidelijke dalende trend op AVAX en ETH, met RSI-waarden onder 45 (oversold maar nog niet extreem). BTC en SOL zijn zijwaarts met lichte daling, terwijl LINK een neutrale RSI heeft. De Fear & Greed Index staat op 10 (Extreme Fear), wat kan wijzen op een mogelijke bodemvorming, maar de techniek (SMA20 onder SMA50 voor AVAX/ETH) bevestigt nog geen omkering. Funding rates zijn overwegend negatief (bearish sentiment), behalve voor ETH en LINK. Geen open posities, dus focus op nieuwe entries met de swing-stijl: wachten op bevestiging van een trendomkering of instappen in de bestaande trend met een terugtest.\n\nGeen open posities, dus kijken naar potentiële long- of short-setups. AVAX en ETH tonen een duidelijke dalende trend (SMA20 < SMA50, prijs onder beide SMA's), maar RSI is nog niet extreem laag (geen duidelijke oversold-bounce). BTC en SOL zijn zijwaarts met lichte neerwaartse druk, maar geen duidelijke swing-setup. LINK heeft een neutrale RSI en SMA20 net boven SMA50, maar de prijs is onder SMA20. Geen van de coins toont een sterke bevestiging voor een long- of short-entry volgens de swing-stijl (terugtest van 4h-niveau met trendbevestiging). De Extreme Fear-index kan een contra-indicatie zijn voor shorts, maar zonder technisch signaal is inactie de veiligste keuze. Geen actie ondernemen deze cyclus.\n\n**Uitgevoerd door de engine:**\n\n- geen acties deze cyclus\n\n**Belangrijkste risico's:**\n\n- Mogelijke verdere daling in AVAX/ETH zonder duidelijke bodem (risico op valse breakouts bij long-entries)\n- Zijwaartse markt kan leiden tot whipsaws (valse signalen) bij BTC/SOL/LINK\n- Extreme Fear kan leiden tot paniekverkopen, wat de volatiliteit verhoogt\n- Negatieve funding rates voor AVAX/BTC/SOL kunnen short-pressure vergroten\n\n---\n*Paper-simulatie op basis van publieke Hyperliquid-data. Geen financieel advies; heuristische liquidatie- en fee-benadering, geen funding-simulatie.*"
       }
     },
     {
@@ -1687,8 +1680,8 @@
             "stop_loss": null,
             "take_profit": null,
             "funding_at_entry": -0.0000279517,
-            "funding_accrued": 0,
-            "last_accrual_at": "2026-11-28T08:04:59.802859+00:00",
+            "funding_accrued": 0.011798995153901334,
+            "last_accrual_at": "2026-11-28T12:05:00.529247+00:00",
             "opened_at": "2026-11-28T08:04:59.802859+00:00"
           }
         },
@@ -1715,8 +1708,8 @@
         "day_key": "2026-11-28",
         "day_start_equity": 1000,
         "equity_high": 1000,
-        "cycles": 2,
-        "last_cycle_at": "2026-11-28T08:04:59.802859+00:00",
+        "cycles": 3,
+        "last_cycle_at": "2026-11-28T12:05:00.529247+00:00",
         "halted": false,
         "halt_reason": null,
         "funding_history": {
@@ -1728,6 +1721,10 @@
             {
               "at": "2026-11-28T08:04:59.802859+00:00",
               "rate": -0.0000279517
+            },
+            {
+              "at": "2026-11-28T12:05:00.529247+00:00",
+              "rate": -0.000009832
             }
           ],
           "BTC": [
@@ -1738,6 +1735,10 @@
             {
               "at": "2026-11-28T08:04:59.802859+00:00",
               "rate": -1.126e-7
+            },
+            {
+              "at": "2026-11-28T12:05:00.529247+00:00",
+              "rate": -0.0000011508
             }
           ],
           "ETH": [
@@ -1748,6 +1749,10 @@
             {
               "at": "2026-11-28T08:04:59.802859+00:00",
               "rate": -0.0000072401
+            },
+            {
+              "at": "2026-11-28T12:05:00.529247+00:00",
+              "rate": 0.0000125
             }
           ],
           "LINK": [
@@ -1758,6 +1763,10 @@
             {
               "at": "2026-11-28T08:04:59.802859+00:00",
               "rate": 0.0000125
+            },
+            {
+              "at": "2026-11-28T12:05:00.529247+00:00",
+              "rate": 0.0000042919
             }
           ],
           "SOL": [
@@ -1768,6 +1777,10 @@
             {
               "at": "2026-11-28T08:04:59.802859+00:00",
               "rate": -0.0000038406
+            },
+            {
+              "at": "2026-11-28T12:05:00.529247+00:00",
+              "rate": -0.0000046381
             }
           ]
         },
@@ -1781,31 +1794,22 @@
         }
       },
       "last_cycle": {
-        "cycle": 2,
-        "at": "2026-11-28T08:04:59.802859+00:00",
-        "equity": 999.87,
+        "cycle": 3,
+        "at": "2026-11-28T12:05:00.529247+00:00",
+        "equity": 999.88,
         "day_pnl_pct": -0.01,
         "open_positions": 1,
         "events": [
           {
-            "type": "open",
+            "type": "funding",
             "coin": "AVAX",
-            "side": "long",
-            "price": 6.5271,
-            "size": 45.96221905593602,
-            "leverage": 3,
-            "margin": 100,
-            "fee": 0.135
-          },
-          {
-            "type": "rejected",
-            "coin": "ETH",
-            "action": "open",
-            "reason": "funding-throttle: |-7.240e-06| onder de entry-drempel 1.500e-05 voor ETH"
+            "income": 0.0118,
+            "hours": 4,
+            "accrued": 0.0118
           }
         ],
-        "market_view": "De markt vertoont brede dalende druk met een Fear & Greed Index op 10 (Extreme Fear). Funding rates zijn overwegend negatief, behalve voor LINK (positief). AVAX, ETH en SOL hebben negatieve funding met voldoende magnitude (>1.5e-05) om carry-posities te overwegen. BTC's funding is te laag (~-0.1%/jaar) om interessant te zijn. LINK heeft positieve funding (11%/jaar), wat een short-carry rechtvaardigt. De funding-trend voor AVAX en ETH is dalend (opbouwend negatief), wat gunstig is voor longs. SOL's funding is negatief maar minder consistent in trend.",
-        "report_markdown": "# Hyperliquid Funding Trading Agent - cyclusrapport\n\n**Tijd:** 2026-11-28T08:04:59.802859+00:00 | **Modus:** paper | **Model:** mistral-medium-latest | **Profiel:** balanced | **Cyclus:** 2\n\n## Markt\n\n| Coin | Prijs | 24u | Trend | RSI | Funding | Max lev |\n|---|---|---|---|---|---|---|\n| AVAX | 6,53 | -3.56% | dalend | 40.9 | -2.79517e-05 | 10 |\n| BTC | 59.738 | -3.43% | zijwaarts | 37.3 | -1.126e-07 | 40 |\n| ETH | 1.656 | -4.56% | dalend | 38.9 | -7.2401e-06 | 25 |\n| LINK | 9,17 | -4.43% | zijwaarts | 48.9 | 1.25e-05 | 10 |\n| SOL | 71,14 | -2.88% | stijgend | 51.4 | -3.8406e-06 | 20 |\n\n## Funding\n\n| Coin | Funding/uur | ~% per jaar | Trend (recente rates) |\n|---|---|---|---|\n| AVAX | -2.795e-05 | -24.5% | -1.81e-05 -> -2.80e-05 |\n| BTC | -1.126e-07 | -0.1% | -3.74e-06 -> -1.13e-07 |\n| ETH | -7.240e-06 | -6.3% | 9.95e-08 -> -7.24e-06 |\n| LINK | 1.250e-05 | 11.0% | 1.25e-05 -> 1.25e-05 |\n| SOL | -3.841e-06 | -3.4% | 4.73e-06 -> -3.84e-06 |\n\n## Sentiment\n\nFear & Greed Index: **10/100** (Extreme Fear), 1d -2,00, 7d -2,00.\n\n## Nieuws (laatste ~48 uur)\n\nSamenvatting: **neutraal** (gem. score -0.1, 1 positief / 2 negatief / 7 neutraal).\n\n| Kop | Bron | Sentiment |\n|---|---|---|\n| Binance receives in-principle approval, plans Asia hub in Bhutan | cointelegraph | positief |\n| Here’s what happened in crypto today | cointelegraph | neutraal |\n| OpenAI Turns the Tables on Apple With Its Own Trade-Secret Theft Claims | decrypt | negatief |\n| Franklin Templeton makes room for HYPE in crypto index ETF | cointelegraph | neutraal |\n| Could AI Break Bitcoin? Not Yet, Research Firm K33 Says | decrypt | neutraal |\n| 4 Scary Bitcoin Charts That Suggest This Bear Market Is Different | decrypt | negatief |\n| Bitcoin whales pile into BTC despite shrinking profit cushion | cointelegraph | neutraal |\n| $7 Billion in Bitcoin Options Just Expired: Here’s What It Means | decrypt | neutraal |\n| Hackers Hit US Air Force Cloud System Running Air-Defense and Munitions Data | decrypt | neutraal |\n| China sets March 2027 rollout for blockchain identity regulations | cointelegraph | neutraal |\n\n## Account (paper)\n\n- **Vrije balans:** 899,87 USD | **Equity:** 999,87 USD | **Dagresultaat:** -0.01%\n- **Gerealiseerd totaal:** 0,00 USD | **Fees betaald:** 0,14 USD | **Posities open:** 1\n\n| Coin | Richting | Size | Entry | Lev | Marge | Liq ~ | uPnL | SL | TP |\n|---|---|---|---|---|---|---|---|---|---|\n| AVAX | long | 45,9622 | 6,53 | 3x | 100,00 | - | 0,00 | - | - |\n\n## Beslissingen\n\n**Marktbeeld:** De markt vertoont brede dalende druk met een Fear & Greed Index op 10 (Extreme Fear). Funding rates zijn overwegend negatief, behalve voor LINK (positief). AVAX, ETH en SOL hebben negatieve funding met voldoende magnitude (>1.5e-05) om carry-posities te overwegen. BTC's funding is te laag (~-0.1%/jaar) om interessant te zijn. LINK heeft positieve funding (11%/jaar), wat een short-carry rechtvaardigt. De funding-trend voor AVAX en ETH is dalend (opbouwend negatief), wat gunstig is voor longs. SOL's funding is negatief maar minder consistent in trend.\n\nSelecteer coins met |funding| > 1.5e-05 en een duidelijke opbouwende trend. AVAX (funding -24.5%/jaar, dalende trend) en ETH (funding -6.3%/jaar, dalende trend) voldoen aan de entry-drempel en bieden voldoende carry-potentieel om de round-trip fees (0.09% in totaal) ruimschoots te dekken. LINK heeft positieve funding (11%/jaar), maar de trend is stabiel (geen opbouw), dus minder aantrekkelijk voor een nieuwe entry. SOL's funding is negatief maar minder consistent. Geen open posities momenteel, dus we openen twee posities (max 2) met de hoogste carry-potentieel: AVAX (long) en ETH (long).\n\n**Uitgevoerd door de engine:**\n\n- OPEN AVAX long @ 6,53 (3x, marge 100,00 USD)\n- GEWEIGERD open ETH: funding-throttle: |-7.240e-06| onder de entry-drempel 1.500e-05 voor ETH\n\n**Belangrijkste risico's:**\n\n- Funding rates kunnen snel normaliseren of omslaan, vooral bij extreme marktcondities (Extreme Fear).\n- Liquidatierisico bij plotselinge prijsbewegingen, ondanks delta-neutrale hedge (perp + spot).\n- Round-trip fees (0.09%) moeten worden gedekt door carry-inkomsten; bij te korte houdtijd kan dit verlies opleveren.\n- Max 2 posities: als een derde coin aantrekkelijk wordt, moet een bestaande positie gesloten worden.\n\n---\n*Paper-simulatie op basis van publieke Hyperliquid-data. Geen financieel advies; markt-neutrale carry-aanname: prijs-PnL nul, funding-inkomsten gesimuleerd op de actuele rate per uur, taker fees 0,045% per kant.*"
+        "market_view": "De markt vertoont brede dalende druk met Extreme Fear (10/100) en negatieve 24u returns voor alle coins. Funding rates zijn gemengd: ETH en LINK positief (longs betalen shorts), AVAX/BTC/SOL negatief (shorts betalen longs). AVAX heeft een sterke negatieve funding-trend (-8.6%/jaar, opbouwend), ETH een positieve piek (11%/jaar, maar recent volatiel). LINK en SOL hebben lage absolute funding. De open AVAX long carry (3x, 5% marge) geniet momenteel van negatieve funding (inkomsten).",
+        "report_markdown": "# Hyperliquid Funding Trading Agent - cyclusrapport\n\n**Tijd:** 2026-11-28T12:05:00.529247+00:00 | **Modus:** paper | **Model:** mistral-medium-latest | **Profiel:** balanced | **Cyclus:** 3\n\n## Markt\n\n| Coin | Prijs | 24u | Trend | RSI | Funding | Max lev |\n|---|---|---|---|---|---|---|\n| AVAX | 6,50 | -4.65% | dalend | 41.2 | -9.832e-06 | 10 |\n| BTC | 59.272 | -3.80% | zijwaarts | 36.1 | -1.1508e-06 | 40 |\n| ETH | 1.650 | -4.17% | dalend | 39.6 | 1.25e-05 | 25 |\n| LINK | 9,15 | -4.04% | zijwaarts | 49.7 | 4.2919e-06 | 10 |\n| SOL | 70,98 | -3.01% | zijwaarts | 51.6 | -4.6381e-06 | 20 |\n\n## Funding\n\n| Coin | Funding/uur | ~% per jaar | Trend (recente rates) |\n|---|---|---|---|\n| AVAX | -9.832e-06 | -8.6% | -1.81e-05 -> -2.80e-05 -> -9.83e-06 |\n| BTC | -1.151e-06 | -1.0% | -3.74e-06 -> -1.13e-07 -> -1.15e-06 |\n| ETH | 1.250e-05 | 11.0% | 9.95e-08 -> -7.24e-06 -> 1.25e-05 |\n| LINK | 4.292e-06 | 3.8% | 1.25e-05 -> 1.25e-05 -> 4.29e-06 |\n| SOL | -4.638e-06 | -4.1% | 4.73e-06 -> -3.84e-06 -> -4.64e-06 |\n\n## Sentiment\n\nFear & Greed Index: **10/100** (Extreme Fear), 1d -2,00, 7d -2,00.\n\n## Nieuws (laatste ~48 uur)\n\nSamenvatting: **neutraal** (gem. score -0.1, 1 positief / 2 negatief / 7 neutraal).\n\n| Kop | Bron | Sentiment |\n|---|---|---|\n| ASEAN+3 agrees on initiative to explore crypto payments cooperation | cointelegraph | neutraal |\n| Binance plans Asia hub in Bhutan, receives preliminary approval | cointelegraph | positief |\n| Here’s what happened in crypto today | cointelegraph | neutraal |\n| OpenAI Turns the Tables on Apple With Its Own Trade-Secret Theft Claims | decrypt | negatief |\n| Franklin Templeton makes room for HYPE in crypto index ETF | cointelegraph | neutraal |\n| Could AI Break Bitcoin? Not Yet, Research Firm K33 Says | decrypt | neutraal |\n| 4 Scary Bitcoin Charts That Suggest This Bear Market Is Different | decrypt | negatief |\n| Bitcoin whales pile into BTC despite shrinking profit cushion | cointelegraph | neutraal |\n| $7 Billion in Bitcoin Options Just Expired: Here’s What It Means | decrypt | neutraal |\n| Hackers Hit US Air Force Cloud System Running Air-Defense and Munitions Data | decrypt | neutraal |\n\n## Account (paper)\n\n- **Vrije balans:** 899,87 USD | **Equity:** 999,88 USD | **Dagresultaat:** -0.01%\n- **Gerealiseerd totaal:** 0,00 USD | **Fees betaald:** 0,14 USD | **Posities open:** 1\n\n| Coin | Richting | Size | Entry | Lev | Marge | Liq ~ | uPnL | SL | TP |\n|---|---|---|---|---|---|---|---|---|---|\n| AVAX | long | 45,9622 | 6,53 | 3x | 100,00 | - | +0,01 | - | - |\n\n## Beslissingen\n\n**Marktbeeld:** De markt vertoont brede dalende druk met Extreme Fear (10/100) en negatieve 24u returns voor alle coins. Funding rates zijn gemengd: ETH en LINK positief (longs betalen shorts), AVAX/BTC/SOL negatief (shorts betalen longs). AVAX heeft een sterke negatieve funding-trend (-8.6%/jaar, opbouwend), ETH een positieve piek (11%/jaar, maar recent volatiel). LINK en SOL hebben lage absolute funding. De open AVAX long carry (3x, 5% marge) geniet momenteel van negatieve funding (inkomsten).\n\nFunding-arbitrage is de enige strategie. AVAX heeft een opbouwende negatieve funding (-9.832e-06, recent -2.795e-05), wat voldoet aan de entry-drempel (|funding| > 1.5e-05) en een duidelijke long-kant (shorts betalen longs) rechtvaardigt. De bestaande AVAX long blijft open. ETH heeft positieve funding (1.25e-05), maar de recentie volatiliteit (van -7.24e-06 naar +1.25e-05) suggereert een piek: wachten op normalisatie. LINK/SOL/BTC hebben funding onder de drempel of onduidelijke trends. Geen nieuwe posities openen; AVAX long behouden.\n\n**Uitgevoerd door de engine:**\n\n- FUNDING AVAX: +0,0118 USD over 4.0u (totaal opgebouwd 0,0118 USD)\n\n**Belangrijkste risico's:**\n\n- Funding-rate omslag bij AVAX (bv. door plotselinge marktstijging of sentimentverbetering)\n- Dagverlieslimiet (5%) bij onverwachte liquidaties (onwaarschijnlijk door delta-neutrale hedge)\n- Lage liquiditeit in AVAX kan funding-volatiliteit vergroten\n\n---\n*Paper-simulatie op basis van publieke Hyperliquid-data. Geen financieel advies; markt-neutrale carry-aanname: prijs-PnL nul, funding-inkomsten gesimuleerd op de actuele rate per uur, taker fees 0,045% per kant.*"
       }
     }
   ]
