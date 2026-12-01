@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T16:25:35.698Z",
+  "updated_at": "2026-12-01T16:28:02.362Z",
   "agents": [
     {
       "name": "v1-uurlijks",
@@ -2988,7 +2988,7 @@
     },
     {
       "name": "v5-15min-regime",
-      "role": "regime-classifier (CALM/RANGING/NERVOUS/FREE FALL, playbook, kill switch, dynamisch universum)",
+      "role": "v5 15-min regime-agent (4-regime classificatie + playbook + kill switch + dynamisch universum)",
       "execution_id": "8d77be6107f45363977429cf3424079faff726fdc0955aa7999e2f154922a5ab",
       "meta": {
         "cycle_seconds": 900
