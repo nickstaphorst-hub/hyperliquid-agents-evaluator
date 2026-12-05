@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T08:13:23.037Z",
+  "updated_at": "2026-12-05T08:42:39.175Z",
   "agents": [
     {
       "name": "v1-uurlijks",
@@ -2626,8 +2626,8 @@
         "day_key": "2026-12-05",
         "day_start_equity": 1009.841974999903,
         "equity_high": 1044.3020124521563,
-        "cycles": 799,
-        "last_cycle_at": "2026-12-05T08:00:23.312397+00:00",
+        "cycles": 801,
+        "last_cycle_at": "2026-12-05T08:31:24.151884+00:00",
         "halted": false,
         "halt_reason": null,
         "shadow_b": {
@@ -3739,19 +3739,19 @@
         }
       },
       "last_cycle": {
-        "cycle": 799,
-        "at": "2026-12-05T08:00:23.312397+00:00",
-        "equity": 1007.03,
-        "day_pnl_pct": -0.28,
+        "cycle": 801,
+        "at": "2026-12-05T08:31:24.151884+00:00",
+        "equity": 1005.77,
+        "day_pnl_pct": -0.4,
         "open_positions": 1,
         "events": [],
-        "market_view": "De markt vertoont extreme bearish signalen: BTC, ETH en SOL handelen ver onder hun SMA20 en SMA50, met RSI-waarden in oversold gebied (BTC: 20.3, ETH: 29.0, SOL: 26.8). De Fear & Greed Index staat op 9/100 (Extreme Fear), en het nieuws is overwegend neutraal tot negatief (margin calls, liquidaties, dalende prijzen). De neerwaartse trend is intact, maar de extreme oversold condities kunnen leiden tot een short-term bounce. De open BTC short positie presteert licht positief (+1.31 USD uPnL), maar de vorige SOL en ETH shorts leverden verlies op door te vroege entries of onvoldoende follow-through.",
-        "report_markdown": "# Hyperliquid Trading Agent - cyclusrapport\n\n**Tijd:** 2026-12-05T08:00:23.312397+00:00 | **Modus:** paper | **Model:** mistral-medium-latest | **Profiel:** balanced | **Cyclus:** 799\n\n## Markt\n\n| Coin | Prijs | 24u | Trend | RSI | Funding | Max lev |\n|---|---|---|---|---|---|---|\n| BTC | 44.812 | -11.43% | dalend | 20.3 | 1.25e-05 | 40 |\n| ETH | 1.409 | -8.92% | dalend | 29.0 | 1.25e-05 | 25 |\n| SOL | 57,70 | -13.90% | dalend | 26.8 | -7.7334e-06 | 20 |\n\n## Sentiment\n\nFear & Greed Index: **9/100** (Extreme Fear), 1d +3,00, 7d -1,00.\n\n## Nieuws (laatste ~48 uur)\n\nSamenvatting: **neutraal** (gem. score -0.4, 0 positief / 3 negatief / 7 neutraal).\n\n| Kop | Bron | Sentiment |\n|---|---|---|\n| Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report | cointelegraph | neutraal |\n| Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed | coindesk | negatief |\n| Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says | coindesk | neutraal |\n| Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings | coindesk | neutraal |\n| Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan | coindesk | neutraal |\n| Kraken parent Payward clears key hurdle to become U.S. crypto trust bank | coindesk | neutraal |\n| Why Metaplanet might sell Bitcoin to buy back its stock | cointelegraph | neutraal |\n| Here’s what happened in crypto today | cointelegraph | neutraal |\n| Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels | decrypt | negatief |\n| FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution | cointelegraph | negatief |\n\n## Account (paper)\n\n- **Vrije balans:** 955,41 USD | **Equity:** 1.007,03 USD | **Dagresultaat:** -0.28%\n- **Gerealiseerd totaal:** +16,62 USD | **Fees betaald:** 10,90 USD | **Posities open:** 1\n\n## Prestatieverleden (leren van trades)\n\n- **Gesloten trades:** 24 | **Win-rate:** 50% | **Netto resultaat:** +23,22 USD (excl. fees, fees totaal 10,90 USD)\n- **Exits:** 18x model-close, 1x stop-loss, 5x take-profit | verliesreeks nu: 2, langste: 3\n\n| Coin | Richting | Size | Entry | Lev | Marge | Liq ~ | uPnL | SL | TP |\n|---|---|---|---|---|---|---|---|---|---|\n| BTC | short | 0,0056 | 45.046 | 5x | 50,31 | 53.155 | +1,31 | 45800.0 | 43916.25 |\n\n## Shadow-exitladder (Upgrade B, meekijkend)\n\n*R-gebaseerd exit-systeem in test: logt wat de ladder zou doen (BE-lock op +1R, trailing vanaf +2R) zonder iets uit te voeren. Het model ziet deze data bewust niet, zodat de vergelijking zuiver blijft.*\n\n| Coin | Richting | R nu | MFE-R | MAE-R | Fase | Shadow-SL | Status |\n|---|---|---|---|---|---|---|---|\n| BTC | short | 0,31 | 0,00 | 0,00 | initieel | 45.800 | ladder actief |\n\n- Nog geen volledig vergeleken trades (30 gejournalaal; de vergelijking vult zich zodra ladder- en echte exit samenkomen).\n- Laatste schaduwevents: track-open BTC; track-open ETH; track-close ETH\n## Trailing-ladder (v2 exit-engine, live)\n\n*BE-lock op +be_lock_r, trailing vanaf +trail_start_r; de engine beheert de stops zelf.*\n\n| Coin | Richting | R nu | MFE-R | MAE-R | Fase | Ladder-SL |\n|---|---|---|---|---|---|---|\n| BTC | short | 0,31 | 0,31 | 0,00 | initieel | 45.800 |\n\n## Beslissingen\n\n**Marktbeeld:** De markt vertoont extreme bearish signalen: BTC, ETH en SOL handelen ver onder hun SMA20 en SMA50, met RSI-waarden in oversold gebied (BTC: 20.3, ETH: 29.0, SOL: 26.8). De Fear & Greed Index staat op 9/100 (Extreme Fear), en het nieuws is overwegend neutraal tot negatief (margin calls, liquidaties, dalende prijzen). De neerwaartse trend is intact, maar de extreme oversold condities kunnen leiden tot een short-term bounce. De open BTC short positie presteert licht positief (+1.31 USD uPnL), maar de vorige SOL en ETH shorts leverden verlies op door te vroege entries of onvoldoende follow-through.\n\nDe markt is technisch oversold, maar de onderliggende trend blijft bearish. De open BTC short heeft een gunstige entry (45046.5 vs. huidige prijs 44812.5) en een redelijke SL/TP. Echter, SOL en ETH hebben in het verleden verliesgevende shorts opgeleverd door te vroege entries of onvoldoende momentum. Gezien de extreme fear en oversold RSI, is het risico op een bounce reëel. We sluiten de BTC short niet, maar openen geen nieuwe posities tot er duidelijke bevestiging is van een hernieuwde neerwaartse impuls (bv. break onder recente lows). De account heeft een verliesreeks van 2, dus de marge-limiet is nog niet gehalveerd, maar voorzichtigheid is geboden.\n\n**Uitgevoerd door de engine:**\n\n- geen acties deze cyclus\n\n**Belangrijkste risico's:**\n\n- Extreme oversold condities kunnen leiden tot een short-term bounce (RSI < 30 voor alle coins).\n- Negatief nieuws (margin calls, liquidaties) kan de markt verder onder druk zetten, maar ook paniekverkopen triggeren die een bounce veroorzaken.\n- Open BTC short heeft een kleine winst, maar de vorige SOL/ETH shorts waren verliesgevend door te vroege entries.\n- Dagverlieslimiet (5%) is nog niet bereikt, maar de verliesreeks van 2 vereist extra voorzichtigheid.\n\n---\n*Paper-simulatie op basis van publieke Hyperliquid-data. Geen financieel advies; heuristische liquidatie- en fee-benadering, geen funding-simulatie.*"
+        "market_view": "Extreem bearish sentiment met sterke neerwaartse trends op BTC, ETH en SOL. Alle drie de coins handelen ver onder hun SMA20 en SMA50, met RSI-waarden in oversold gebied (BTC: 20.9, ETH: 29.0, SOL: 26.7). De Fear & Greed Index staat op 9 (Extreme Fear), en nieuws is overwegend neutraal tot negatief met focus op margin calls en liquidaties. De markt toont tekenen van paniekverkoop, maar oversold condities kunnen leiden tot een short-term bounce. De open BTC short positie presteert licht positief (+0.05 USD uPnL) en heeft nog ruimte tot de liquidatieprijs (~53154.87).",
+        "report_markdown": "# Hyperliquid Trading Agent - cyclusrapport\n\n**Tijd:** 2026-12-05T08:31:24.151884+00:00 | **Modus:** paper | **Model:** mistral-medium-latest | **Profiel:** balanced | **Cyclus:** 801\n\n## Markt\n\n| Coin | Prijs | 24u | Trend | RSI | Funding | Max lev |\n|---|---|---|---|---|---|---|\n| BTC | 45.038 | -10.22% | dalend | 20.9 | 1.25e-05 | 40 |\n| ETH | 1.408 | -8.31% | dalend | 29.0 | 1.25e-05 | 25 |\n| SOL | 57,58 | -12.95% | dalend | 26.7 | 7.7566e-06 | 20 |\n\n## Sentiment\n\nFear & Greed Index: **9/100** (Extreme Fear), 1d +3,00, 7d -1,00.\n\n## Nieuws (laatste ~48 uur)\n\nSamenvatting: **neutraal** (gem. score -0.4, 0 positief / 3 negatief / 7 neutraal).\n\n| Kop | Bron | Sentiment |\n|---|---|---|\n| Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report | cointelegraph | neutraal |\n| Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed | coindesk | negatief |\n| Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says | coindesk | neutraal |\n| Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings | coindesk | neutraal |\n| Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan | coindesk | neutraal |\n| Kraken parent Payward clears key hurdle to become U.S. crypto trust bank | coindesk | neutraal |\n| Why Metaplanet might sell Bitcoin to buy back its stock | cointelegraph | neutraal |\n| Here’s what happened in crypto today | cointelegraph | neutraal |\n| Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels | decrypt | negatief |\n| FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution | cointelegraph | negatief |\n\n## Account (paper)\n\n- **Vrije balans:** 955,41 USD | **Equity:** 1.005,77 USD | **Dagresultaat:** -0.40%\n- **Gerealiseerd totaal:** +16,62 USD | **Fees betaald:** 10,90 USD | **Posities open:** 1\n\n## Prestatieverleden (leren van trades)\n\n- **Gesloten trades:** 24 | **Win-rate:** 50% | **Netto resultaat:** +23,22 USD (excl. fees, fees totaal 10,90 USD)\n- **Exits:** 18x model-close, 1x stop-loss, 5x take-profit | verliesreeks nu: 2, langste: 3\n\n| Coin | Richting | Size | Entry | Lev | Marge | Liq ~ | uPnL | SL | TP |\n|---|---|---|---|---|---|---|---|---|---|\n| BTC | short | 0,0056 | 45.046 | 5x | 50,31 | 53.155 | +0,05 | 45800.0 | 43916.25 |\n\n## Shadow-exitladder (Upgrade B, meekijkend)\n\n*R-gebaseerd exit-systeem in test: logt wat de ladder zou doen (BE-lock op +1R, trailing vanaf +2R) zonder iets uit te voeren. Het model ziet deze data bewust niet, zodat de vergelijking zuiver blijft.*\n\n| Coin | Richting | R nu | MFE-R | MAE-R | Fase | Shadow-SL | Status |\n|---|---|---|---|---|---|---|---|\n| BTC | short | 0,01 | 0,00 | 0,00 | initieel | 45.800 | ladder actief |\n\n- Nog geen volledig vergeleken trades (30 gejournalaal; de vergelijking vult zich zodra ladder- en echte exit samenkomen).\n- Laatste schaduwevents: track-open BTC; track-open ETH; track-close ETH\n## Trailing-ladder (v2 exit-engine, live)\n\n*BE-lock op +be_lock_r, trailing vanaf +trail_start_r; de engine beheert de stops zelf.*\n\n| Coin | Richting | R nu | MFE-R | MAE-R | Fase | Ladder-SL |\n|---|---|---|---|---|---|---|\n| BTC | short | 0,01 | 0,31 | 0,00 | initieel | 45.800 |\n\n## Beslissingen\n\n**Marktbeeld:** Extreem bearish sentiment met sterke neerwaartse trends op BTC, ETH en SOL. Alle drie de coins handelen ver onder hun SMA20 en SMA50, met RSI-waarden in oversold gebied (BTC: 20.9, ETH: 29.0, SOL: 26.7). De Fear & Greed Index staat op 9 (Extreme Fear), en nieuws is overwegend neutraal tot negatief met focus op margin calls en liquidaties. De markt toont tekenen van paniekverkoop, maar oversold condities kunnen leiden tot een short-term bounce. De open BTC short positie presteert licht positief (+0.05 USD uPnL) en heeft nog ruimte tot de liquidatieprijs (~53154.87).\n\nDe markt is in een duidelijke downtrend met extreme angst, maar oversold RSI-waarden en de recent gesloten SOL short (verlies) en ETH short (kleine winst) suggereren voorzichtigheid. De BTC short is nog open en presteert licht positief, maar de neerwaartse momentum lijkt af te nemen (RSI 20.9 is extreem laag). Geen nieuwe shorts openen tot er bevestiging is van een doorzetting van de trend of een duidelijke bounce. De open BTC short kan behouden blijven zolang de thesis intact is (prijs onder SMA20/50, RSI oversold maar trend nog dalend). SOL en ETH tonen vergelijkbare patronen, maar de prestatiehistorie (SOL: 50% win-rate maar netto verlies, ETH: betere win-rate) en de recent gesloten posities (SOL verlies, ETH kleine winst) rechtvaardigen geen nieuwe entries op dit moment.\n\n**Uitgevoerd door de engine:**\n\n- geen acties deze cyclus\n\n**Belangrijkste risico's:**\n\n- Mogelijke short-term bounce door extreme oversold condities (RSI < 30 voor alle coins)\n- Verhoogde volatiliteit door margin calls en liquidaties in de markt (nieuws)\n- Risico op een 'dead cat bounce' die shorts kan uitschakelen voordat de downtrend hervat\n- Open BTC short kan onder druk komen als de prijs boven de SMA20 (52927.8) uitbreekt\n- Verliesreeks van 2 trades: volgende verlies zou de marge-limiet halveren (regel 10)\n\n---\n*Paper-simulatie op basis van publieke Hyperliquid-data. Geen financieel advies; heuristische liquidatie- en fee-benadering, geen funding-simulatie.*"
       }
     },
     {
       "name": "v3-swing",
-      "role": "swing",
+      "role": "swing (5 coins BTC/ETH/SOL/AVAX/LINK)",
       "execution_id": "2b4e857202a852e5b961074e67a91376c32a55b225c157b888603f0b0841a030",
       "meta": {
         "cycle_seconds": 14400
@@ -3792,7 +3792,7 @@
     },
     {
       "name": "v4-funding",
-      "role": "funding/carry markt-neutraal",
+      "role": "funding/carry (markt-neutraal)",
       "execution_id": "2ca6f9cf30da5efd890612fb56bf2d6634fb3da481045a7081c09f1a62947587",
       "meta": {
         "cycle_seconds": 14400
@@ -4127,56 +4127,16 @@
     },
     {
       "name": "v5-15min-regime",
-      "role": "15-min regime",
+      "role": "15-min regime (BTC/ETH/SOL + dynamische top-liquiditeits-coin)",
       "execution_id": "8d77be6107f45363977429cf3424079faff726fdc0955aa7999e2f154922a5ab",
       "meta": {
         "cycle_seconds": 900
       },
       "account": {
         "started_at": "2026-12-01T16:19:55.944353+00:00",
-        "balance": 974.5483995239632,
-        "positions": {
-          "ZEC": {
-            "coin": "ZEC",
-            "side": "short",
-            "size": 0.05939543801384499,
-            "entry_price": 841.445,
-            "leverage": 2,
-            "margin": 24.9889971697799,
-            "liq_price": 1220.09525,
-            "stop_loss": 855,
-            "take_profit": 821.1125000000002,
-            "opened_at": "2026-12-05T08:04:47.245600+00:00",
-            "ladder_state": {
-              "version": 1,
-              "phase": 0,
-              "entry_price": 841.445,
-              "sl_dist": 13.55499999999995,
-              "r_unit_usd": 13.555,
-              "be_price": 840.6876995,
-              "fav_price": 841.445,
-              "mfe_r": 0,
-              "mae_r": 0,
-              "opened_at": "2026-12-05T08:04:47.245600+00:00"
-            },
-            "regime": "CALM"
-          }
-        },
+        "balance": 999.0276448354105,
+        "positions": {},
         "trades": [
-          {
-            "coin": "HYPE",
-            "side": "long",
-            "action": "close",
-            "price": 65.2865,
-            "size": 0.7610847940866379,
-            "notional": 49.68856240913728,
-            "leverage": 2,
-            "margin": 24.973665619563366,
-            "pnl": -0.26,
-            "fee": 0.022359853084111776,
-            "at": "2026-12-03T23:22:51.015555+00:00",
-            "reason": ""
-          },
           {
             "coin": "ZEC",
             "side": "long",
@@ -4974,49 +4934,37 @@
               "long-trades hebben tot nu toe netto verlies opgeleverd (3 trades, -2,38 USD): vraag een sterker bevestigd signaal voordat je weer long opent.",
               "Win-rate is 38% over 24 trades: verscherp je entry-criteria en wacht op duidelijke bevestiging."
             ]
+          },
+          {
+            "coin": "ZEC",
+            "side": "short",
+            "action": "close",
+            "price": 849.645,
+            "size": 0.05939543801384499,
+            "notional": 50.465036931273325,
+            "leverage": 2,
+            "margin": 24.9889971697799,
+            "pnl": -0.49,
+            "fee": 0.022709266619072997,
+            "at": "2026-12-05T08:20:10.908033+00:00",
+            "reason": ""
           }
         ],
-        "realized_pnl": 4.933369777093284,
-        "fees_paid": 5.395973083349829,
+        "realized_pnl": 4.446327185379759,
+        "fees_paid": 5.418682349968902,
         "day_key": "2026-12-05",
         "day_start_equity": 1000.8517039357002,
         "equity_high": 1010.7100531039664,
-        "cycles": 371,
-        "last_cycle_at": "2026-12-05T08:04:47.245600+00:00",
+        "cycles": 373,
+        "last_cycle_at": "2026-12-05T08:35:34.130395+00:00",
         "halted": false,
         "halt_reason": null,
         "shadow_b": {
           "version": 1,
           "mode": "shadow",
           "risk_pct": 1,
-          "positions": {
-            "ZEC": {
-              "coin": "ZEC",
-              "side": "short",
-              "entry_price": 841.445,
-              "actual_sl": 855,
-              "actual_tp": 821.1125000000002,
-              "opened_at": "2026-12-05T08:04:47.245600+00:00",
-              "r_unit_usd": 0.8051,
-              "be_price": 840.6876995,
-              "phase": 0,
-              "shadow_stop": 855,
-              "fav_price": 841.445,
-              "mfe_r": 0,
-              "mae_r": 0,
-              "shadow_exit": null
-            }
-          },
+          "positions": {},
           "log": [
-            {
-              "at": "2026-12-03T17:15:44.946606+00:00",
-              "type": "track-close",
-              "coin": "BTC",
-              "reason": "target",
-              "real_r": 1.5,
-              "shadow_exit": false,
-              "comparison": "echte-exit-eerst"
-            },
             {
               "at": "2026-12-03T17:15:44.946606+00:00",
               "type": "track-close",
@@ -5547,27 +5495,18 @@
               "entry": 841.445,
               "actual_sl": 855,
               "r_unit_usd": 0.8051
+            },
+            {
+              "at": "2026-12-05T08:20:10.908033+00:00",
+              "type": "track-close",
+              "coin": "ZEC",
+              "reason": "close",
+              "real_r": -0.605,
+              "shadow_exit": false,
+              "comparison": "echte-exit-eerst"
             }
           ],
           "journal": [
-            {
-              "coin": "SOL",
-              "side": "short",
-              "opened_at": "2026-12-03T16:45:02.411297+00:00",
-              "closed_at": "2026-12-03T17:15:44.946606+00:00",
-              "reason": "regime-exit",
-              "r_unit_usd": 0.5699,
-              "mfe_r": 0,
-              "mae_r": 0,
-              "phase_at_close": 0,
-              "shadow_stop_at_close": 69.5,
-              "real_exit_price": 67.9555,
-              "real_r": 0.971,
-              "shadow_exit": null,
-              "shadow_r": null,
-              "delta_r": null,
-              "comparison": "echte-exit-eerst"
-            },
             {
               "coin": "HYPE",
               "side": "long",
@@ -6089,6 +6028,24 @@
               "shadow_r": null,
               "delta_r": null,
               "comparison": "echte-exit-eerst"
+            },
+            {
+              "coin": "ZEC",
+              "side": "short",
+              "opened_at": "2026-12-05T08:04:47.245600+00:00",
+              "closed_at": "2026-12-05T08:20:10.908033+00:00",
+              "reason": "close",
+              "r_unit_usd": 0.8051,
+              "mfe_r": 0,
+              "mae_r": 0,
+              "phase_at_close": 0,
+              "shadow_stop_at_close": 855,
+              "real_exit_price": 849.645,
+              "real_r": -0.605,
+              "shadow_exit": null,
+              "shadow_r": null,
+              "delta_r": null,
+              "comparison": "echte-exit-eerst"
             }
           ]
         },
@@ -6097,25 +6054,14 @@
         ]
       },
       "last_cycle": {
-        "cycle": 371,
-        "at": "2026-12-05T08:04:47.245600+00:00",
-        "equity": 999.54,
-        "day_pnl_pct": -0.13,
-        "open_positions": 1,
-        "events": [
-          {
-            "type": "open",
-            "coin": "ZEC",
-            "side": "short",
-            "price": 841.445,
-            "size": 0.05939543801384499,
-            "leverage": 2,
-            "margin": 24.9889971697799,
-            "fee": 0.022490097452801908
-          }
-        ],
-        "market_view": "De markt vertoont een zijwaarts tot licht dalende trend met extreme angst (Fear & Greed Index: 9/100). BTC, ETH en SOL zijn in een RANGING regime, terwijl ZEC in een CALM-dalend regime zit. De volatiliteit is laag tot gematigd, met uitschieters bij ZEC (1.83%). De laatste trades tonen een verliesreeks van 6, wat vraagt om extra selectiviteit en kleinere posities. Longs hebben historisch slecht gepresteerd, dus focus op shorts met duidelijke bevestiging.",
-        "report_markdown": "# Hyperliquid Trading Agent - cyclusrapport\n\n**Tijd:** 2026-12-05T08:04:47.245600+00:00 | **Modus:** paper | **Model:** mistral-medium-latest | **Profiel:** balanced | **Cyclus:** 371\n\n## Markt\n\n| Coin | Prijs | 24u | Trend | RSI | Funding | Max lev |\n|---|---|---|---|---|---|---|\n| BTC | 44.760 | -11.58% | zijwaarts | 52.1 | 1.25e-05 | 40 |\n| ETH | 1.404 | -9.26% | dalend | 46.8 | 1.25e-05 | 25 |\n| SOL | 57,39 | -14.39% | zijwaarts | 52.9 | 1.2736e-06 | 20 |\n| ZEC | 841,45 | -7.19% | dalend | 57.9 | 1.25e-05 | 10 |\n\n**Dynamisch universum deze cyclus:** ZEC (gekozen op hoogste 24u USD-volume, memecoins uitgesloten)\n\n## Regimes (v5)\n\n| Coin | Regime | Trend | Vol | Vol-ratio | 6-bar |\n|---|---|---|---|---|---|\n| BTC | **RANGING** | sideways | 0.583% | 0.472 | 0.251% |\n| ETH | **RANGING** | sideways | 0.402% | 0.391 | -0.064% |\n| SOL | **RANGING** | sideways | 0.511% | 0.397 | -0.289% |\n| ZEC | **CALM** | down | 1.007% | 0.65 | 1.013% |\n\n## Sentiment\n\nFear & Greed Index: **9/100** (Extreme Fear), 1d +3,00, 7d -1,00.\n\n## Nieuws (laatste ~48 uur)\n\nSamenvatting: **neutraal** (gem. score -0.4, 0 positief / 3 negatief / 7 neutraal).\n\n| Kop | Bron | Sentiment |\n|---|---|---|\n| Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report | cointelegraph | neutraal |\n| Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed | coindesk | negatief |\n| Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says | coindesk | neutraal |\n| Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings | coindesk | neutraal |\n| Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan | coindesk | neutraal |\n| Kraken parent Payward clears key hurdle to become U.S. crypto trust bank | coindesk | neutraal |\n| Why Metaplanet might sell Bitcoin to buy back its stock | cointelegraph | neutraal |\n| Here’s what happened in crypto today | cointelegraph | neutraal |\n| Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels | decrypt | negatief |\n| FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution | cointelegraph | negatief |\n\n## Account (paper)\n\n- **Vrije balans:** 974,55 USD | **Equity:** 999,54 USD | **Dagresultaat:** -0.13%\n- **Gerealiseerd totaal:** +4,93 USD | **Fees betaald:** 5,40 USD | **Posities open:** 1\n\n## Prestatieverleden (leren van trades)\n\n- **Gesloten trades:** 24 | **Win-rate:** 38% | **Netto resultaat:** +2,69 USD (excl. fees, fees totaal 5,40 USD)\n- **Exits:** 13x model-close, 4x stop-loss, 7x take-profit | verliesreeks nu: 6, langste: 6\n**Lessen voor volgende trades:**\n- Verliesreeks van 6 trades op een rij: wees extra selectief en overweeg een kleinere margin_fraction tot de reeks gebroken is.\n- long-trades hebben tot nu toe netto verlies opgeleverd (3 trades, -2,38 USD): vraag een sterker bevestigd signaal voordat je weer long opent.\n- Win-rate is 38% over 24 trades: verscherp je entry-criteria en wacht op duidelijke bevestiging.\n\n| Coin | Richting | Size | Entry | Lev | Marge | Liq ~ | uPnL | SL | TP |\n|---|---|---|---|---|---|---|---|---|---|\n| ZEC | short | 0,0594 | 841,45 | 2x | 24,99 | 1.220 | -0,00 | 855.0 | 821.1125000000002 |\n\n## Shadow-exitladder (Upgrade B, meekijkend)\n\n*R-gebaseerd exit-systeem in test: logt wat de ladder zou doen (BE-lock op +1R, trailing vanaf +2R) zonder iets uit te voeren. Het model ziet deze data bewust niet, zodat de vergelijking zuiver blijft.*\n\n| Coin | Richting | R nu | MFE-R | MAE-R | Fase | Shadow-SL | Status |\n|---|---|---|---|---|---|---|---|\n| ZEC | short | -0,00 | 0,00 | 0,00 | initieel | 855,00 | ladder actief |\n\n- Nog geen volledig vergeleken trades (30 gejournalaal; de vergelijking vult zich zodra ladder- en echte exit samenkomen).\n- Laatste schaduwevents: track-close BTC; track-close ZEC; track-open ZEC\n## Trailing-ladder (v2 exit-engine, live)\n\n*BE-lock op +be_lock_r, trailing vanaf +trail_start_r; de engine beheert de stops zelf.*\n\n| Coin | Richting | R nu | MFE-R | MAE-R | Fase | Ladder-SL |\n|---|---|---|---|---|---|---|\n| ZEC | short | -0,00 | 0,00 | 0,00 | initieel | 855,00 |\n\n## Beslissingen\n\n**Marktbeeld:** De markt vertoont een zijwaarts tot licht dalende trend met extreme angst (Fear & Greed Index: 9/100). BTC, ETH en SOL zijn in een RANGING regime, terwijl ZEC in een CALM-dalend regime zit. De volatiliteit is laag tot gematigd, met uitschieters bij ZEC (1.83%). De laatste trades tonen een verliesreeks van 6, wat vraagt om extra selectiviteit en kleinere posities. Longs hebben historisch slecht gepresteerd, dus focus op shorts met duidelijke bevestiging.\n\nGelet op de RANGING regimes voor BTC, ETH en SOL, is mean-reversion de aangewezen strategie: koop bij de onderkant van de band, verkoop bij de bovenkant. ZEC is in een CALM-dalend regime, dus trend-following (short-bias) is hier van toepassing. Echter, de verliesreeks van 6 en de lage win-rate (38%) vragen om voorzichtigheid. We openen alleen posities met een sterke setup en kleine marge (2.5% in plaats van 5% om de verliesreeks te doorbreken). Geen longs openen totdat de trend duidelijker omkeert. ZEC toont een dalende trend met hoge volatiliteit, maar de laatste close (841.5) is boven de SMA20 (841.7365), wat een zwakke pullback suggereert. BTC en ETH zitten in een smalle range, maar de prijs is dicht bij de SMA20, wat een mogelijke mean-reversion entry biedt. SOL vertoont een zijwaartse trend met lage volatiliteit, maar de RSI (52.9) is neutraal, dus geen duidelijke entry.\n\n**Uitgevoerd door de engine:**\n\n- OPEN ZEC short @ 841,45 (2x, marge 24,99 USD)\n\n**Belangrijkste risico's:**\n\n- Verliesreeks van 6 trades kan leiden tot emotionele beslissingen; houd marge klein.\n- Extreme Fear (9/100) kan leiden tot plotselinge omkeringen (short squeeze).\n- ZEC heeft hoge volatiliteit (1.83%), wat bredere stops vereist.\n- BTC en ETH zitten in een smalle range; breakouts kunnen vals zijn.\n- Historisch slechte prestaties van longs: vermijd longs tot duidelijke omkering.\n\n---\n*Paper-simulatie op basis van publieke Hyperliquid-data. Geen financieel advies; heuristische liquidatie- en fee-benadering, geen funding-simulatie.*"
+        "cycle": 373,
+        "at": "2026-12-05T08:35:34.130395+00:00",
+        "equity": 999.03,
+        "day_pnl_pct": -0.18,
+        "open_positions": 0,
+        "events": [],
+        "market_view": "De markt vertoont een zijwaartse trend voor BTC, ETH en SOL, met ZEC in een lichte dalende trend. Alle coins zijn geclassificeerd als RANGING, wat wijst op mean-reversion strategieën. De Fear & Greed Index staat op 9 (Extreme Fear), wat kan duiden op oversold omstandigheden, maar de recente nieuwsstroom (margin calls, dalende BTC) en de verliesreeks van 7 trades vragen om extra voorzichtigheid. De volatiliteit is laag tot matig, met ZEC als meest volatiel. Geen open posities momenteel, dus focus op nieuwe entries met strenge criteria.",
+        "report_markdown": "# Hyperliquid Trading Agent - cyclusrapport\n\n**Tijd:** 2026-12-05T08:35:34.130395+00:00 | **Modus:** paper | **Model:** mistral-medium-latest | **Profiel:** balanced | **Cyclus:** 373\n\n## Markt\n\n| Coin | Prijs | 24u | Trend | RSI | Funding | Max lev |\n|---|---|---|---|---|---|---|\n| BTC | 45.098 | -11.20% | zijwaarts | 55.0 | 1.25e-05 | 40 |\n| ETH | 1.410 | -8.72% | zijwaarts | 51.5 | 1.25e-05 | 25 |\n| SOL | 57,65 | -13.64% | zijwaarts | 56.4 | 1.05328e-05 | 20 |\n| ZEC | 833,10 | -5.03% | dalend | 44.0 | 8.9443e-06 | 10 |\n\n**Dynamisch universum deze cyclus:** ZEC (gekozen op hoogste 24u USD-volume, memecoins uitgesloten)\n\n## Regimes (v5)\n\n| Coin | Regime | Trend | Vol | Vol-ratio | 6-bar |\n|---|---|---|---|---|---|\n| BTC | **RANGING** | sideways | 0.566% | 0.464 | 0.388% |\n| ETH | **RANGING** | sideways | 0.369% | 0.362 | 0.349% |\n| SOL | **RANGING** | sideways | 0.467% | 0.368 | -0.273% |\n| ZEC | **RANGING** | sideways | 0.858% | 0.548 | -0.546% |\n\n## Sentiment\n\nFear & Greed Index: **9/100** (Extreme Fear), 1d +3,00, 7d -1,00.\n\n## Nieuws (laatste ~48 uur)\n\nSamenvatting: **neutraal** (gem. score -0.4, 0 positief / 3 negatief / 7 neutraal).\n\n| Kop | Bron | Sentiment |\n|---|---|---|\n| Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report | cointelegraph | neutraal |\n| Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed | coindesk | negatief |\n| Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says | coindesk | neutraal |\n| Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings | coindesk | neutraal |\n| Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan | coindesk | neutraal |\n| Kraken parent Payward clears key hurdle to become U.S. crypto trust bank | coindesk | neutraal |\n| Why Metaplanet might sell Bitcoin to buy back its stock | cointelegraph | neutraal |\n| Here’s what happened in crypto today | cointelegraph | neutraal |\n| Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels | decrypt | negatief |\n| FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution | cointelegraph | negatief |\n\n## Account (paper)\n\n- **Vrije balans:** 999,03 USD | **Equity:** 999,03 USD | **Dagresultaat:** -0.18%\n- **Gerealiseerd totaal:** +4,45 USD | **Fees betaald:** 5,42 USD | **Posities open:** 0\n\n## Prestatieverleden (leren van trades)\n\n- **Gesloten trades:** 25 | **Win-rate:** 36% | **Netto resultaat:** +2,20 USD (excl. fees, fees totaal 5,42 USD)\n- **Exits:** 14x model-close, 4x stop-loss, 7x take-profit | verliesreeks nu: 7, langste: 7\n**Lessen voor volgende trades:**\n- Verliesreeks van 7 trades op een rij: wees extra selectief en overweeg een kleinere margin_fraction tot de reeks gebroken is.\n- long-trades hebben tot nu toe netto verlies opgeleverd (3 trades, -2,38 USD): vraag een sterker bevestigd signaal voordat je weer long opent.\n- Win-rate is 36% over 25 trades: verscherp je entry-criteria en wacht op duidelijke bevestiging.\n\n## Shadow-exitladder (Upgrade B, meekijkend)\n\n*R-gebaseerd exit-systeem in test: logt wat de ladder zou doen (BE-lock op +1R, trailing vanaf +2R) zonder iets uit te voeren. Het model ziet deze data bewust niet, zodat de vergelijking zuiver blijft.*\n\n- Nog geen volledig vergeleken trades (30 gejournalaal; de vergelijking vult zich zodra ladder- en echte exit samenkomen).\n- Laatste schaduwevents: track-close ZEC; track-open ZEC; track-close ZEC\n## Beslissingen\n\n**Marktbeeld:** De markt vertoont een zijwaartse trend voor BTC, ETH en SOL, met ZEC in een lichte dalende trend. Alle coins zijn geclassificeerd als RANGING, wat wijst op mean-reversion strategieën. De Fear & Greed Index staat op 9 (Extreme Fear), wat kan duiden op oversold omstandigheden, maar de recente nieuwsstroom (margin calls, dalende BTC) en de verliesreeks van 7 trades vragen om extra voorzichtigheid. De volatiliteit is laag tot matig, met ZEC als meest volatiel. Geen open posities momenteel, dus focus op nieuwe entries met strenge criteria.\n\nGelet op de RANGING regimes voor alle coins, de extreme fear in de markt, en de verliesreeks van 7 trades, is voorzichtigheid geboden. Mean-reversion is de aangewezen strategie, maar alleen bij duidelijke bandranden. BTC en ETH zitten dicht bij hun SMA20, wat een mogelijke entry voor mean-reversion biedt, maar de RSI-waarden (55.0 en 51.5) zijn niet extreem genoeg voor een sterke omkering. SOL heeft een RSI van 56.4, ook niet extreem. ZEC heeft een RSI van 44.0 (oversold) en een dalende trend, wat een short-kans kan bieden, maar de volatiliteit is hoog (1.84%) en de vorige ZEC-shorts leverden gemengde resultaten op. Geen van de coins toont een overtuigende setup voor een nieuwe entry onder de huidige omstandigheden en gelet op de verliesreeks. Bovendien is de win-rate laag (36%) en zijn long-trades tot nu toe verlieslatend, dus wachten op betere bevestiging is gepast.\n\n**Uitgevoerd door de engine:**\n\n- geen acties deze cyclus\n\n**Belangrijkste risico's:**\n\n- Verliesreeks van 7 trades: extra selectiviteit vereist om verdere verliezen te voorkomen.\n- Extreme Fear (9/100) kan leiden tot verdere paniekverkopen, wat de volatiliteit verhoogt.\n- ZEC heeft hoge volatiliteit (1.84%) en een dalende trend, wat het risico op stop-loss triggers vergroot.\n- Geen open posities, maar de vorige trades op ZEC en SOL toonden dat mean-reversion in RANGING regimes niet altijd winstgevend was.\n- De engine halveert de marge-limiet bij een verliesreeks van 3+, dus de maximale margin_fraction is nu 2.5% (0.025) in plaats van 5%.\n\n---\n*Paper-simulatie op basis van publieke Hyperliquid-data. Geen financieel advies; heuristische liquidatie- en fee-benadering, geen funding-simulatie.*"
       }
     }
   ]
