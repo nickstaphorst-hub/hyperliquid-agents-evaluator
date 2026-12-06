@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-06T11:01:37.358Z",
+  "updated_at": "2026-12-06T12:55:58.335Z",
   "agents": [
     {
       "name": "v1-uurlijks",
-      "role": "uurlijkse baseline",
+      "role": "uurlijkse baseline (BTC/ETH/SOL)",
       "execution_id": "8d77be6107f45363977429cf3424079f67bb85be26fc5fae83c6ae8209e6f55a",
       "meta": {
         "cycle_seconds": 3600
@@ -719,8 +719,8 @@
         "day_key": "2026-12-06",
         "day_start_equity": 963.2667355504962,
         "equity_high": 1007.8896528741402,
-        "cycles": 514,
-        "last_cycle_at": "2026-12-06T10:05:17.653171+00:00",
+        "cycles": 516,
+        "last_cycle_at": "2026-12-06T12:05:01.107204+00:00",
         "halted": false,
         "halt_reason": null,
         "shadow_b": {
@@ -1823,191 +1823,28 @@
         }
       },
       "last_cycle": {
-        "cycle": 514,
-        "at": "2026-12-06T10:05:17.653171+00:00",
+        "cycle": 516,
+        "at": "2026-12-06T12:05:01.107204+00:00",
         "equity": 962.15,
         "day_pnl_pct": -0.12,
         "open_positions": 0,
         "events": [],
-        "market_view": "De markt vertoont een sterke dalende trend voor BTC, ETH en SOL, met alle drie de coins ver onder hun SMA20 en SMA50. RSI-waarden zijn laag (BTC: 26.2, ETH: 32.6, SOL: 30.9), wat duidt op oversold condities, maar de trend blijft dalend. De Fear & Greed Index staat op 8 (Extreme Fear), wat vaak een contrair signaal kan zijn, maar de techniek en momentum wijzen nog niet op een ommekeer. Het nieuws is neutraal met een lichte negatieve ondertoon, maar geen acute triggers voor een trendbreuk. Gezien het slechte prestatieverleden (win-rate 20%, netto verlies op zowel long als short) en de lessen om strengere entry-criteria toe te passen, is voorzichtigheid geboden.",
-        "report_markdown": "# Hyperliquid Trading Agent - cyclusrapport\n\n**Tijd:** 2026-12-06T10:05:17.653171+00:00 | **Modus:** paper | **Model:** mistral-medium-latest | **Profiel:** balanced | **Cyclus:** 514\n\n## Markt\n\n| Coin | Prijs | 24u | Trend | RSI | Funding | Max lev |\n|---|---|---|---|---|---|---|\n| BTC | 44.782 | -0.04% | dalend | 26.2 | 1.25e-05 | 40 |\n| ETH | 1.413 | +0.25% | dalend | 32.6 | 1.25e-05 | 25 |\n| SOL | 59,52 | +3.93% | dalend | 30.9 | 3.9027e-06 | 20 |\n\n## Sentiment\n\nFear & Greed Index: **8/100** (Extreme Fear), 1d -1,00, 7d -3,00.\n\n## Nieuws (laatste ~48 uur)\n\nSamenvatting: **neutraal** (gem. score -0.1, 1 positief / 2 negatief / 7 neutraal).\n\n| Kop | Bron | Sentiment |\n|---|---|---|\n| OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat | cointelegraph | neutraal |\n| Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat | coindesk | neutraal |\n| Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP | decrypt | neutraal |\n| Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar | coindesk | neutraal |\n| If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know | decrypt | negatief |\n| Here’s what happened in crypto today | cointelegraph | neutraal |\n| FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns | coindesk | negatief |\n| Binance announces post-quantum upgrade for blockchain security | cointelegraph | positief |\n| From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe | decrypt | neutraal |\n| Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper | coindesk | neutraal |\n\n## Account (paper)\n\n- **Vrije balans:** 962,15 USD | **Equity:** 962,15 USD | **Dagresultaat:** -0.12%\n- **Gerealiseerd totaal:** -22,53 USD | **Fees betaald:** 15,32 USD | **Posities open:** 0\n\n## Prestatieverleden (leren van trades)\n\n- **Gesloten trades:** 25 | **Win-rate:** 20% | **Netto resultaat:** -26,56 USD (excl. fees, fees totaal 15,32 USD)\n- **Exits:** 18x model-close, 6x stop-loss, 1x take-profit | verliesreeks nu: 2, langste: 10\n**Lessen voor volgende trades:**\n- long-trades hebben tot nu toe netto verlies opgeleverd (5 trades, -7,71 USD): vraag een sterker bevestigd signaal voordat je weer long opent.\n- short-trades hebben tot nu toe netto verlies opgeleverd (20 trades, -18,85 USD): vraag een sterker bevestigd signaal voordat je weer short opent.\n- Win-rate is 20% over 25 trades: verscherp je entry-criteria en wacht op duidelijke bevestiging.\n\n## Shadow-exitladder (Upgrade B, meekijkend)\n\n*R-gebaseerd exit-systeem in test: logt wat de ladder zou doen (BE-lock op +1R, trailing vanaf +2R) zonder iets uit te voeren. Het model ziet deze data bewust niet, zodat de vergelijking zuiver blijft.*\n\n- **Vergelijking tot nu toe:** 2 vergeleken trades: echte exits -1.23 R vs ladder +0.26 R (**delta +1.49 R** voor de ladder), 30 gejounnaalde trades totaal.\n- Laatste schaduwevents: track-close SOL; track-open BTC; track-close BTC\n## Beslissingen\n\n**Marktbeeld:** De markt vertoont een sterke dalende trend voor BTC, ETH en SOL, met alle drie de coins ver onder hun SMA20 en SMA50. RSI-waarden zijn laag (BTC: 26.2, ETH: 32.6, SOL: 30.9), wat duidt op oversold condities, maar de trend blijft dalend. De Fear & Greed Index staat op 8 (Extreme Fear), wat vaak een contrair signaal kan zijn, maar de techniek en momentum wijzen nog niet op een ommekeer. Het nieuws is neutraal met een lichte negatieve ondertoon, maar geen acute triggers voor een trendbreuk. Gezien het slechte prestatieverleden (win-rate 20%, netto verlies op zowel long als short) en de lessen om strengere entry-criteria toe te passen, is voorzichtigheid geboden.\n\nDe markt is technisch zwak met dalende trends en oversold RSI's, maar het ontbreken van een duidelijke omkeersignaal (bijv. bullish divergences, volume-spikes of sentiment-ommekeer) rechtvaardigt geen nieuwe short-entries. Long-entries zijn risicovol gezien de dalende trends en het slechte verleden van long-trades. Geen van de coins toont een bevestigd signaal dat voldoet aan de verscherpte criteria. Bovendien is de equity onveranderd (geen open posities), dus er is geen noodzaak om posities te sluiten.\n\n**Uitgevoerd door de engine:**\n\n- geen acties deze cyclus\n\n**Belangrijkste risico's:**\n\n- Dalende trend kan doorzetten, wat short-entries aantrekkelijk maakt, maar het risico op een short squeeze (gezien Extreme Fear) is aanwezig.\n- Oversold RSI's kunnen leiden tot een technische rebound, wat long-entries risicovol maakt zonder bevestiging.\n- Nieuwsstroom blijft neutraal/negatief, wat de markt kan blijven drukken.\n- Slechte win-rate in het verleden (20%) benadrukt de noodzaak van strengere entry-criteria.\n\n---\n*Paper-simulatie op basis van publieke Hyperliquid-data. Geen financieel advies; heuristische liquidatie- en fee-benadering, geen funding-simulatie.*"
+        "market_view": "De markt vertoont een duidelijke neerwaartse trend voor BTC, ETH en SOL, met alle drie de coins onder hun SMA20 en SMA50. De RSI-waarden (BTC: 29.9, ETH: 34.5, SOL: 34.2) duiden op oversold condities, maar de trend blijft dalend. De Fear & Greed Index staat op 8 (Extreme Fear), wat kan wijzen op mogelijke bodemvorming, maar de technische signalen en het prestatieverleden (win-rate 20%, netto verlies op shorts) vragen om voorzichtigheid. Het nieuws is neutraal met een lichte negatieve ondertoon, maar geen directe catalysators voor een ommekeer.",
+        "report_markdown": "# Hyperliquid Trading Agent - cyclusrapport\n\n**Tijd:** 2026-12-06T12:05:01.107204+00:00 | **Modus:** paper | **Model:** mistral-medium-latest | **Profiel:** balanced | **Cyclus:** 516\n\n## Markt\n\n| Coin | Prijs | 24u | Trend | RSI | Funding | Max lev |\n|---|---|---|---|---|---|---|\n| BTC | 44.926 | +5.23% | dalend | 29.9 | 1.25e-05 | 40 |\n| ETH | 1.404 | +3.79% | dalend | 34.5 | 1.25e-05 | 25 |\n| SOL | 60,06 | +7.68% | dalend | 34.2 | -4.4603e-06 | 20 |\n\n## Sentiment\n\nFear & Greed Index: **8/100** (Extreme Fear), 1d -1,00, 7d -3,00.\n\n## Nieuws (laatste ~48 uur)\n\nSamenvatting: **neutraal** (gem. score -0.2, 1 positief / 3 negatief / 6 neutraal).\n\n| Kop | Bron | Sentiment |\n|---|---|---|\n| AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI | decrypt | neutraal |\n| Meta has cut 1.5M teen accounts following Australia social media ban: Reuters | cointelegraph | negatief |\n| OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat | cointelegraph | neutraal |\n| Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat | coindesk | neutraal |\n| Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP | decrypt | neutraal |\n| Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar | coindesk | neutraal |\n| If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know | decrypt | negatief |\n| Here’s what happened in crypto today | cointelegraph | neutraal |\n| FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns | coindesk | negatief |\n| Binance announces post-quantum upgrade for blockchain security | cointelegraph | positief |\n\n## Account (paper)\n\n- **Vrije balans:** 962,15 USD | **Equity:** 962,15 USD | **Dagresultaat:** -0.12%\n- **Gerealiseerd totaal:** -22,53 USD | **Fees betaald:** 15,32 USD | **Posities open:** 0\n\n## Prestatieverleden (leren van trades)\n\n- **Gesloten trades:** 25 | **Win-rate:** 20% | **Netto resultaat:** -26,56 USD (excl. fees, fees totaal 15,32 USD)\n- **Exits:** 18x model-close, 6x stop-loss, 1x take-profit | verliesreeks nu: 2, langste: 10\n**Lessen voor volgende trades:**\n- long-trades hebben tot nu toe netto verlies opgeleverd (5 trades, -7,71 USD): vraag een sterker bevestigd signaal voordat je weer long opent.\n- short-trades hebben tot nu toe netto verlies opgeleverd (20 trades, -18,85 USD): vraag een sterker bevestigd signaal voordat je weer short opent.\n- Win-rate is 20% over 25 trades: verscherp je entry-criteria en wacht op duidelijke bevestiging.\n\n## Shadow-exitladder (Upgrade B, meekijkend)\n\n*R-gebaseerd exit-systeem in test: logt wat de ladder zou doen (BE-lock op +1R, trailing vanaf +2R) zonder iets uit te voeren. Het model ziet deze data bewust niet, zodat de vergelijking zuiver blijft.*\n\n- **Vergelijking tot nu toe:** 2 vergeleken trades: echte exits -1.23 R vs ladder +0.26 R (**delta +1.49 R** voor de ladder), 30 gejounnaalde trades totaal.\n- Laatste schaduwevents: track-close SOL; track-open BTC; track-close BTC\n## Beslissingen\n\n**Marktbeeld:** De markt vertoont een duidelijke neerwaartse trend voor BTC, ETH en SOL, met alle drie de coins onder hun SMA20 en SMA50. De RSI-waarden (BTC: 29.9, ETH: 34.5, SOL: 34.2) duiden op oversold condities, maar de trend blijft dalend. De Fear & Greed Index staat op 8 (Extreme Fear), wat kan wijzen op mogelijke bodemvorming, maar de technische signalen en het prestatieverleden (win-rate 20%, netto verlies op shorts) vragen om voorzichtigheid. Het nieuws is neutraal met een lichte negatieve ondertoon, maar geen directe catalysators voor een ommekeer.\n\nGelet op het prestatieverleden (netto verlies op zowel longs als shorts, win-rate 20%) en de huidige marktomstandigheden (oversold maar dalende trend), is het raadzaam om geen nieuwe posities te openen. De vorige shorts op BTC en SOL leverden kleine verliezen op, en de lessen tonen aan dat sterker bevestigde signalen nodig zijn. De RSI-waarden suggereren mogelijke bodemvorming, maar zonder duidelijke omkeersignalen (bijv. bullish divergences, sterke volume-bevestiging) is het risico op verdere daling te groot. Bovendien is de dagverlieslimiet nog niet bereikt, maar de recentie verliezen (2 op rij) en de lage win-rate rechtvaardigen een afwachtende houding.\n\n**Uitgevoerd door de engine:**\n\n- geen acties deze cyclus\n\n**Belangrijkste risico's:**\n\n- Verdere daling van de markt ondanks oversold RSI-waarden (valse bodems)\n- Mogelijke liquidaties bij openen van posities met te kleine marge of te hoge leverage\n- Negatief nieuws (bijv. regulatoire acties) dat de dalende trend versterkt\n- Funding rates (positief voor BTC/ETH) kunnen short-kosten verhogen\n\n---\n*Paper-simulatie op basis van publieke Hyperliquid-data. Geen financieel advies; heuristische liquidatie- en fee-benadering, geen funding-simulatie.*"
       }
     },
     {
       "name": "v2-15min-ladder",
-      "role": "15-min ladder",
+      "role": "15-min trailing-ladder (BTC/ETH/SOL)",
       "execution_id": "8d77be6107f45363977429cf3424079fdd3a23479370563d9063b7f95cd82e80",
       "meta": {
         "cycle_seconds": 900
       },
       "account": {
         "started_at": "2026-11-27T09:50:54.000706+00:00",
-        "balance": 838.9539310464609,
-        "positions": {
-          "BTC": {
-            "coin": "BTC",
-            "side": "short",
-            "size": 0.011658496672233615,
-            "entry_price": 44999.5,
-            "leverage": 5,
-            "margin": 104.92530420043532,
-            "liq_price": 53099.41,
-            "stop_loss": 45500,
-            "take_profit": 44248.75,
-            "opened_at": "2026-12-06T10:17:43.090399+00:00",
-            "ladder_state": {
-              "version": 1,
-              "phase": 0,
-              "entry_price": 44999.5,
-              "sl_dist": 500.5,
-              "r_unit_usd": 500.5,
-              "be_price": 44959.00045,
-              "fav_price": 44826.5,
-              "mfe_r": 0.34565434565434566,
-              "mae_r": 0,
-              "opened_at": "2026-12-06T10:17:43.090399+00:00",
-              "side": "short"
-            }
-          },
-          "ETH": {
-            "coin": "ETH",
-            "side": "short",
-            "size": 0.37058570674034774,
-            "entry_price": 1415.35,
-            "leverage": 5,
-            "margin": 104.90169600699022,
-            "liq_price": 1670.1129999999998,
-            "stop_loss": 1450,
-            "take_profit": 1363.3749999999998,
-            "opened_at": "2026-12-06T10:17:43.090399+00:00",
-            "ladder_state": {
-              "version": 1,
-              "phase": 0,
-              "entry_price": 1415.35,
-              "sl_dist": 34.65000000000009,
-              "r_unit_usd": 34.65,
-              "be_price": 1414.076185,
-              "fav_price": 1410.05,
-              "mfe_r": 0.15295815295815124,
-              "mae_r": 0,
-              "opened_at": "2026-12-06T10:17:43.090399+00:00",
-              "side": "short"
-            }
-          }
-        },
+        "balance": 1022.1195715324873,
+        "positions": {},
         "trades": [
-          {
-            "coin": "BTC",
-            "side": "short",
-            "action": "close",
-            "price": 44309,
-            "size": 0.01170529017871949,
-            "notional": 518.6497025288819,
-            "leverage": 5,
-            "margin": 102.9070586062124,
-            "pnl": -4.11,
-            "fee": 0.23339236613799685,
-            "at": "2026-12-05T04:09:02.683686+00:00",
-            "reason": ""
-          },
-          {
-            "coin": "SOL",
-            "side": "short",
-            "action": "open",
-            "price": 56.4775,
-            "size": 9.04493908562489,
-            "notional": 510.8355472083797,
-            "leverage": 5,
-            "margin": 102.16710944167593,
-            "pnl": null,
-            "fee": 0.22987599624377086,
-            "at": "2026-12-05T04:09:02.683686+00:00",
-            "reason": "SOL toont de sterkste daling (-16.74% 24u) en laagste RSI (25.5) in het universum. Prijs handelt ver onder SMA20 ($66.87) en SMA50 ($69.87), wat de bearish thesis bevestigt. Eerdere SOL-shorts hadden gemengde resultaten, maar de huidige setup is sterker. SL op $57.5 (boven recent high $57.58) en TP "
-          },
-          {
-            "coin": "SOL",
-            "side": "short",
-            "action": "close",
-            "price": 56.8745,
-            "size": 9.04493908562489,
-            "notional": 514.4263880253727,
-            "leverage": 5,
-            "margin": 102.16710944167593,
-            "pnl": -3.59,
-            "fee": 0.2314918746114177,
-            "at": "2026-12-05T04:24:20.370889+00:00",
-            "reason": ""
-          },
-          {
-            "coin": "BTC",
-            "side": "short",
-            "action": "open",
-            "price": 44728.5,
-            "size": 0.011332993555310573,
-            "notional": 506.907802238709,
-            "leverage": 5,
-            "margin": 101.3815604477418,
-            "pnl": null,
-            "fee": 0.22810851100741905,
-            "at": "2026-12-05T04:39:51.991220+00:00",
-            "reason": "BTC handelt ver onder SMA20 (53662.75) en SMA50 (57456.68) met RSI 21.4 (extreem oversold). Historisch presteert BTC short goed (win-rate 71%). De neerwaartse trend is intact en wordt bevestigd door negatief nieuws (margin calls, liquidaties). SL op 45500 (boven recent high 45500) en TP op 42000 (1."
-          },
-          {
-            "coin": "ETH",
-            "side": "short",
-            "action": "close",
-            "price": 1411.05,
-            "size": 0.3489248854580585,
-            "notional": 492.35045962559343,
-            "leverage": 5,
-            "margin": 99.91464095091504,
-            "pnl": 7.22,
-            "fee": 0.22155770683151704,
-            "at": "2026-12-05T05:10:36.423575+00:00",
-            "reason": ""
-          },
-          {
-            "coin": "BTC",
-            "side": "short",
-            "action": "close",
-            "price": 45170.5,
-            "size": 0.011332993555310573,
-            "notional": 511.91698539015624,
-            "leverage": 5,
-            "margin": 101.3815604477418,
-            "pnl": -5.01,
-            "fee": 0.2303626434255703,
-            "at": "2026-12-05T05:25:55.745380+00:00",
-            "reason": ""
-          },
-          {
-            "coin": "BTC",
-            "side": "short",
-            "action": "open",
-            "price": 45046.5,
-            "size": 0.005584463821180518,
-            "notional": 251.56054952080822,
-            "leverage": 5,
-            "margin": 50.312109904161645,
-            "pnl": null,
-            "fee": 0.11320224728436369,
-            "at": "2026-12-05T07:29:37.826961+00:00",
-            "reason": "BTC handelt ver onder SMA20 (53679.3) en SMA50 (57463.3) met RSI 22.4 (extreem oversold). Historisch presteert BTC goed in short-posities bij dergelijke omstandigheden (netto +37,88 USD). De neerwaartse trend is intact, en het negatieve nieuws ondersteunt de thesis. SL op 45800 (boven recent hoogtep"
-          },
-          {
-            "coin": "ETH",
-            "side": "short",
-            "action": "open",
-            "price": 1410.05,
-            "size": 0.17838534020707575,
-            "notional": 251.53224895898714,
-            "leverage": 5,
-            "margin": 50.30644979179743,
-            "pnl": null,
-            "fee": 0.1131895120315442,
-            "at": "2026-12-05T07:29:37.826961+00:00",
-            "reason": "ETH toont vergelijkbare bearish signalen als BTC: onder SMA20 (1579.58) en SMA50 (1633.856), RSI 31.0 (oversold). Historisch presteert ETH goed in short-posities (netto +17,52 USD). SL op 1450 (boven recent hoogtepunt) en TP op 1350 (1.5R onder entry)."
-          },
           {
             "coin": "ETH",
             "side": "short",
@@ -2595,128 +2432,135 @@
             "fee": 0.236028816015728,
             "at": "2026-12-06T10:17:43.090399+00:00",
             "reason": "ETH handelt onder SMA20 (1471.58) en SMA50 (1587.046) met RSI 33.1 (oversold). 24u trend dalend (+0.40% vandaag, maar sterke daling in context). Short setup met SL boven 1450 (recent weerstandsniveau) en TP bij 1350 (R:R ~1.5). Prestatieverleden toont sterke winst op ETH shorts (netto +34.90 USD)."
+          },
+          {
+            "coin": "BTC",
+            "side": "short",
+            "action": "close",
+            "price": 45165.5,
+            "size": 0.011658496672233615,
+            "notional": 526.5618314497674,
+            "leverage": 5,
+            "margin": 104.92530420043532,
+            "pnl": -1.94,
+            "fee": 0.23695282415239532,
+            "at": "2026-12-06T11:18:51.077104+00:00",
+            "reason": ""
+          },
+          {
+            "coin": "BTC",
+            "side": "short",
+            "action": "open",
+            "price": 45222.5,
+            "size": 0.011601679956231388,
+            "notional": 524.6569718206739,
+            "leverage": 5,
+            "margin": 104.93139436413479,
+            "pnl": null,
+            "fee": 0.23609563731930325,
+            "at": "2026-12-06T11:49:21.381559+00:00",
+            "reason": "BTC handelt ver onder SMA20 (48053) en SMA50 (55076) met RSI 28.3 (extreem oversold). De 24u-daling (-3.20%) en dalende trend bevestigen bearish momentum. SL op 46000 (boven recent hoogtepunt 45222.5 + buffer) en TP op 43500 (1.5R onder entry ~45222)."
+          },
+          {
+            "coin": "SOL",
+            "side": "short",
+            "action": "open",
+            "price": 60.1485,
+            "size": 4.360365794674965,
+            "notional": 262.2694620010071,
+            "leverage": 5,
+            "margin": 52.453892400201426,
+            "pnl": null,
+            "fee": 0.1180212579004532,
+            "at": "2026-12-06T11:49:21.381559+00:00",
+            "reason": "SOL toont een 24u-stijging (+5.97%) maar handelt nog steeds onder SMA20 (61.81) en SMA50 (67.80) met RSI 32.8 (oversold). De dalende trend op langere termijn en lage RSI suggereren een mogelijke dead-cat bounce. SL op 62.5 (boven recent hoogtepunt 60.15 + buffer) en TP op 57 (1.5R onder entry). Lage"
+          },
+          {
+            "coin": "SOL",
+            "side": "short",
+            "action": "close",
+            "price": 60.0715,
+            "size": 4.360365794674965,
+            "notional": 261.9337138348171,
+            "leverage": 5,
+            "margin": 52.453892400201426,
+            "pnl": 0.34,
+            "fee": 0.1178701712256677,
+            "at": "2026-12-06T12:04:36.899110+00:00",
+            "reason": ""
+          },
+          {
+            "coin": "SOL",
+            "side": "short",
+            "action": "open",
+            "price": 60.4925,
+            "size": 4.3195054558304875,
+            "notional": 261.29768378682576,
+            "leverage": 5,
+            "margin": 52.259536757365154,
+            "pnl": null,
+            "fee": 0.11758395770407158,
+            "at": "2026-12-06T12:19:51.997439+00:00",
+            "reason": "SOL handelt onder SMA20 (61.47) en SMA50 (67.58) met RSI 35.3 (oversold). De 24u-stijging (+8.43%) lijkt een correctie in een dalende trend. Prestatieverleden toont winst op ETH shorts maar verlies op SOL shorts; deze setup is vergelijkbaar met eerdere winstgevende ETH shorts. SL op 62.5 (boven SMA2"
+          },
+          {
+            "coin": "BTC",
+            "side": "short",
+            "action": "stop",
+            "price": 46000,
+            "size": 0.011601679956231388,
+            "notional": 533.6772779866438,
+            "leverage": 5,
+            "margin": 104.93139436413479,
+            "pnl": -9.02,
+            "fee": 0.24015477509398972,
+            "at": "2026-12-06T12:35:10.138424+00:00",
+            "reason": "stop-loss geraakt"
+          },
+          {
+            "coin": "ETH",
+            "side": "short",
+            "action": "close",
+            "price": 1442.95,
+            "size": 0.37058570674034774,
+            "notional": 534.7366455409848,
+            "leverage": 5,
+            "margin": 104.90169600699022,
+            "pnl": -10.23,
+            "fee": 0.24063149049344315,
+            "at": "2026-12-06T12:50:26.020652+00:00",
+            "reason": ""
+          },
+          {
+            "coin": "SOL",
+            "side": "short",
+            "action": "close",
+            "price": 61.508,
+            "size": 4.3195054558304875,
+            "notional": 265.6841415772216,
+            "leverage": 5,
+            "margin": 52.259536757365154,
+            "pnl": -4.39,
+            "fee": 0.11955786370974973,
+            "at": "2026-12-06T12:50:26.020652+00:00",
+            "reason": ""
           }
         ],
-        "realized_pnl": 68.39849985930609,
-        "fees_paid": 19.61756860542026,
+        "realized_pnl": 43.16400811550584,
+        "fees_paid": 21.044436583019333,
         "day_key": "2026-12-06",
         "day_start_equity": 1072.0855836586686,
         "equity_high": 1079.5924552990132,
-        "cycles": 907,
-        "last_cycle_at": "2026-12-06T10:48:15.678314+00:00",
+        "cycles": 916,
+        "last_cycle_at": "2026-12-06T12:50:44.910949+00:00",
         "halted": false,
         "halt_reason": null,
         "shadow_b": {
           "version": 1,
           "mode": "shadow",
           "risk_pct": 1,
-          "positions": {
-            "BTC": {
-              "coin": "BTC",
-              "side": "short",
-              "entry_price": 44999.5,
-              "actual_sl": 45500,
-              "actual_tp": 44248.75,
-              "opened_at": "2026-12-06T10:17:43.090399+00:00",
-              "r_unit_usd": 5.8351,
-              "be_price": 44959.00045,
-              "phase": 0,
-              "shadow_stop": 45500,
-              "fav_price": 44999.5,
-              "mfe_r": 0,
-              "mae_r": 0,
-              "shadow_exit": null
-            },
-            "ETH": {
-              "coin": "ETH",
-              "side": "short",
-              "entry_price": 1415.35,
-              "actual_sl": 1450,
-              "actual_tp": 1363.3749999999998,
-              "opened_at": "2026-12-06T10:17:43.090399+00:00",
-              "r_unit_usd": 12.8408,
-              "be_price": 1414.076185,
-              "phase": 0,
-              "shadow_stop": 1450,
-              "fav_price": 1415.35,
-              "mfe_r": 0,
-              "mae_r": 0,
-              "shadow_exit": null
-            }
-          },
+          "positions": {},
           "log": [
-            {
-              "at": "2026-12-04T23:15:03.834479+00:00",
-              "type": "track-close",
-              "coin": "BTC",
-              "reason": "target",
-              "real_r": 1.5,
-              "shadow_exit": false,
-              "comparison": "echte-exit-eerst"
-            },
-            {
-              "at": "2026-12-04T23:15:03.834479+00:00",
-              "type": "track-open",
-              "coin": "SOL",
-              "side": "short",
-              "entry": 55.2685,
-              "actual_sl": 58.5,
-              "r_unit_usd": 30.5366
-            },
-            {
-              "at": "2026-12-04T23:47:05.738806+00:00",
-              "type": "track-close",
-              "coin": "ETH",
-              "reason": "stop",
-              "real_r": -1,
-              "shadow_exit": false,
-              "comparison": "echte-exit-eerst"
-            },
-            {
-              "at": "2026-12-04T23:47:05.738806+00:00",
-              "type": "track-close",
-              "coin": "SOL",
-              "reason": "close",
-              "real_r": -0.89,
-              "shadow_exit": false,
-              "comparison": "echte-exit-eerst"
-            },
-            {
-              "at": "2026-12-04T23:47:31.217823+00:00",
-              "type": "track-open",
-              "coin": "BTC",
-              "side": "short",
-              "entry": 45678.5,
-              "actual_sl": 46500,
-              "r_unit_usd": 8.9865
-            },
-            {
-              "at": "2026-12-04T23:47:31.217823+00:00",
-              "type": "track-open",
-              "coin": "ETH",
-              "side": "short",
-              "entry": 1431.75,
-              "actual_sl": 1480,
-              "r_unit_usd": 16.8356
-            },
-            {
-              "at": "2026-12-05T01:04:25.045356+00:00",
-              "type": "track-close",
-              "coin": "BTC",
-              "reason": "target",
-              "real_r": 1.5,
-              "shadow_exit": false,
-              "comparison": "echte-exit-eerst"
-            },
-            {
-              "at": "2026-12-05T02:36:12.888996+00:00",
-              "type": "track-open",
-              "coin": "BTC",
-              "side": "short",
-              "entry": 43957.5,
-              "actual_sl": 44500,
-              "r_unit_usd": 6.3501
-            },
             {
               "at": "2026-12-05T03:38:07.645203+00:00",
               "type": "track-open",
@@ -3184,99 +3028,81 @@
               "entry": 1415.35,
               "actual_sl": 1450,
               "r_unit_usd": 12.8408
+            },
+            {
+              "at": "2026-12-06T11:18:51.077104+00:00",
+              "type": "track-close",
+              "coin": "BTC",
+              "reason": "close",
+              "real_r": -0.332,
+              "shadow_exit": false,
+              "comparison": "echte-exit-eerst"
+            },
+            {
+              "at": "2026-12-06T11:49:21.381559+00:00",
+              "type": "track-open",
+              "coin": "BTC",
+              "side": "short",
+              "entry": 45222.5,
+              "actual_sl": 46000,
+              "r_unit_usd": 9.0203
+            },
+            {
+              "at": "2026-12-06T11:49:21.381559+00:00",
+              "type": "track-open",
+              "coin": "SOL",
+              "side": "short",
+              "entry": 60.1485,
+              "actual_sl": 62.5,
+              "r_unit_usd": 10.2534
+            },
+            {
+              "at": "2026-12-06T12:04:36.899110+00:00",
+              "type": "track-close",
+              "coin": "SOL",
+              "reason": "close",
+              "real_r": 0.033,
+              "shadow_exit": false,
+              "comparison": "echte-exit-eerst"
+            },
+            {
+              "at": "2026-12-06T12:19:51.997439+00:00",
+              "type": "track-open",
+              "coin": "SOL",
+              "side": "short",
+              "entry": 60.4925,
+              "actual_sl": 62.5,
+              "r_unit_usd": 8.6714
+            },
+            {
+              "at": "2026-12-06T12:35:10.138424+00:00",
+              "type": "track-close",
+              "coin": "BTC",
+              "reason": "stop",
+              "real_r": -1,
+              "shadow_exit": false,
+              "comparison": "echte-exit-eerst"
+            },
+            {
+              "at": "2026-12-06T12:50:26.020652+00:00",
+              "type": "track-close",
+              "coin": "ETH",
+              "reason": "close",
+              "real_r": -0.797,
+              "shadow_exit": false,
+              "comparison": "echte-exit-eerst"
+            },
+            {
+              "at": "2026-12-06T12:50:26.020652+00:00",
+              "type": "track-close",
+              "coin": "SOL",
+              "reason": "close",
+              "real_r": -0.506,
+              "shadow_exit": false,
+              "comparison": "echte-exit-eerst"
             }
           ],
           "journal": [
-            {
-              "coin": "BTC",
-              "side": "short",
-              "opened_at": "2026-12-04T22:59:29.572213+00:00",
-              "closed_at": "2026-12-04T23:15:03.834479+00:00",
-              "reason": "target",
-              "r_unit_usd": 6.4449,
-              "mfe_r": 0,
-              "mae_r": 0,
-              "phase_at_close": 0,
-              "shadow_stop_at_close": 46500,
-              "real_exit_price": 45061.25,
-              "real_r": 1.5,
-              "shadow_exit": null,
-              "shadow_r": null,
-              "delta_r": null,
-              "comparison": "echte-exit-eerst"
-            },
-            {
-              "coin": "ETH",
-              "side": "short",
-              "opened_at": "2026-12-04T22:59:29.572213+00:00",
-              "closed_at": "2026-12-04T23:47:05.738806+00:00",
-              "reason": "stop",
-              "r_unit_usd": 10.2876,
-              "mfe_r": 0,
-              "mae_r": 0,
-              "phase_at_close": 0,
-              "shadow_stop_at_close": 1430,
-              "real_exit_price": 1430,
-              "real_r": -1,
-              "shadow_exit": null,
-              "shadow_r": null,
-              "delta_r": null,
-              "comparison": "echte-exit-eerst"
-            },
-            {
-              "coin": "SOL",
-              "side": "short",
-              "opened_at": "2026-12-04T23:15:03.834479+00:00",
-              "closed_at": "2026-12-04T23:47:05.738806+00:00",
-              "reason": "close",
-              "r_unit_usd": 30.5366,
-              "mfe_r": 0,
-              "mae_r": 0,
-              "phase_at_close": 0,
-              "shadow_stop_at_close": 58.5,
-              "real_exit_price": 58.146,
-              "real_r": -0.89,
-              "shadow_exit": null,
-              "shadow_r": null,
-              "delta_r": null,
-              "comparison": "echte-exit-eerst"
-            },
-            {
-              "coin": "BTC",
-              "side": "short",
-              "opened_at": "2026-12-04T23:47:31.217823+00:00",
-              "closed_at": "2026-12-05T01:04:25.045356+00:00",
-              "reason": "target",
-              "r_unit_usd": 8.9865,
-              "mfe_r": 0,
-              "mae_r": 0,
-              "phase_at_close": 0,
-              "shadow_stop_at_close": 46500,
-              "real_exit_price": 44446.25,
-              "real_r": 1.5,
-              "shadow_exit": null,
-              "shadow_r": null,
-              "delta_r": null,
-              "comparison": "echte-exit-eerst"
-            },
-            {
-              "coin": "SOL",
-              "side": "short",
-              "opened_at": "2026-12-05T03:38:07.645203+00:00",
-              "closed_at": "2026-12-05T03:53:45.972469+00:00",
-              "reason": "close",
-              "r_unit_usd": 7.9051,
-              "mfe_r": 0,
-              "mae_r": 0,
-              "phase_at_close": 0,
-              "shadow_stop_at_close": 58.5,
-              "real_exit_price": 56.4365,
-              "real_r": 0.175,
-              "shadow_exit": null,
-              "shadow_r": null,
-              "delta_r": null,
-              "comparison": "echte-exit-eerst"
-            },
             {
               "coin": "BTC",
               "side": "short",
@@ -3726,19 +3552,109 @@
               "shadow_r": null,
               "delta_r": null,
               "comparison": "echte-exit-eerst"
+            },
+            {
+              "coin": "BTC",
+              "side": "short",
+              "opened_at": "2026-12-06T10:17:43.090399+00:00",
+              "closed_at": "2026-12-06T11:18:51.077104+00:00",
+              "reason": "close",
+              "r_unit_usd": 5.8351,
+              "mfe_r": 0,
+              "mae_r": 0,
+              "phase_at_close": 0,
+              "shadow_stop_at_close": 45500,
+              "real_exit_price": 45165.5,
+              "real_r": -0.332,
+              "shadow_exit": null,
+              "shadow_r": null,
+              "delta_r": null,
+              "comparison": "echte-exit-eerst"
+            },
+            {
+              "coin": "SOL",
+              "side": "short",
+              "opened_at": "2026-12-06T11:49:21.381559+00:00",
+              "closed_at": "2026-12-06T12:04:36.899110+00:00",
+              "reason": "close",
+              "r_unit_usd": 10.2534,
+              "mfe_r": 0,
+              "mae_r": 0,
+              "phase_at_close": 0,
+              "shadow_stop_at_close": 62.5,
+              "real_exit_price": 60.0715,
+              "real_r": 0.033,
+              "shadow_exit": null,
+              "shadow_r": null,
+              "delta_r": null,
+              "comparison": "echte-exit-eerst"
+            },
+            {
+              "coin": "BTC",
+              "side": "short",
+              "opened_at": "2026-12-06T11:49:21.381559+00:00",
+              "closed_at": "2026-12-06T12:35:10.138424+00:00",
+              "reason": "stop",
+              "r_unit_usd": 9.0203,
+              "mfe_r": 0,
+              "mae_r": 0,
+              "phase_at_close": 0,
+              "shadow_stop_at_close": 46000,
+              "real_exit_price": 46000,
+              "real_r": -1,
+              "shadow_exit": null,
+              "shadow_r": null,
+              "delta_r": null,
+              "comparison": "echte-exit-eerst"
+            },
+            {
+              "coin": "ETH",
+              "side": "short",
+              "opened_at": "2026-12-06T10:17:43.090399+00:00",
+              "closed_at": "2026-12-06T12:50:26.020652+00:00",
+              "reason": "close",
+              "r_unit_usd": 12.8408,
+              "mfe_r": 0,
+              "mae_r": 0,
+              "phase_at_close": 0,
+              "shadow_stop_at_close": 1450,
+              "real_exit_price": 1442.95,
+              "real_r": -0.797,
+              "shadow_exit": null,
+              "shadow_r": null,
+              "delta_r": null,
+              "comparison": "echte-exit-eerst"
+            },
+            {
+              "coin": "SOL",
+              "side": "short",
+              "opened_at": "2026-12-06T12:19:51.997439+00:00",
+              "closed_at": "2026-12-06T12:50:26.020652+00:00",
+              "reason": "close",
+              "r_unit_usd": 8.6714,
+              "mfe_r": 0,
+              "mae_r": 0,
+              "phase_at_close": 0,
+              "shadow_stop_at_close": 62.5,
+              "real_exit_price": 61.508,
+              "real_r": -0.506,
+              "shadow_exit": null,
+              "shadow_r": null,
+              "delta_r": null,
+              "comparison": "echte-exit-eerst"
             }
           ]
         }
       },
       "last_cycle": {
-        "cycle": 907,
-        "at": "2026-12-06T10:48:15.678314+00:00",
-        "equity": 1052.26,
-        "day_pnl_pct": -1.85,
-        "open_positions": 2,
+        "cycle": 916,
+        "at": "2026-12-06T12:50:44.910949+00:00",
+        "equity": 1022.12,
+        "day_pnl_pct": -4.66,
+        "open_positions": 0,
         "events": [],
-        "market_view": "De markt vertoont een sterke bearish trend met extreme angst (Fear & Greed Index: 8/100). BTC, ETH en SOL handelen allemaal ver onder hun SMA20 en SMA50, met RSI-waarden in oversold gebied (BTC: 26.8, ETH: 32.3, SOL: 31.6). De 24u-prijzen zijn dalend, hoewel SOL een lichte stijging (+4.91%) laat zien. De open posities (BTC en ETH short) zijn winstgevend (+1.52 USD en +1.96 USD), maar de trend blijft dalend. Het nieuws is neutraal met een lichte negatieve bias, maar geen directe catalysatoren voor een ommekeer. De account heeft een dagverlies van -1.85%, maar dit is binnen de limieten.",
-        "report_markdown": "# Hyperliquid Trading Agent - cyclusrapport\n\n**Tijd:** 2026-12-06T10:48:15.678314+00:00 | **Modus:** paper | **Model:** mistral-medium-latest | **Profiel:** balanced | **Cyclus:** 907\n\n## Markt\n\n| Coin | Prijs | 24u | Trend | RSI | Funding | Max lev |\n|---|---|---|---|---|---|---|\n| BTC | 44.870 | +1.10% | dalend | 26.8 | 1.25e-05 | 40 |\n| ETH | 1.410 | +0.17% | dalend | 32.3 | 1.25e-05 | 25 |\n| SOL | 59,73 | +4.91% | dalend | 31.6 | 4.5644e-06 | 20 |\n\n## Sentiment\n\nFear & Greed Index: **8/100** (Extreme Fear), 1d -1,00, 7d -3,00.\n\n## Nieuws (laatste ~48 uur)\n\nSamenvatting: **neutraal** (gem. score -0.2, 1 positief / 3 negatief / 6 neutraal).\n\n| Kop | Bron | Sentiment |\n|---|---|---|\n| Meta has cut 1.5M teen accounts following Australia social media ban: Reuters | cointelegraph | negatief |\n| OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat | cointelegraph | neutraal |\n| Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat | coindesk | neutraal |\n| Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP | decrypt | neutraal |\n| Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar | coindesk | neutraal |\n| If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know | decrypt | negatief |\n| Here’s what happened in crypto today | cointelegraph | neutraal |\n| FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns | coindesk | negatief |\n| Binance announces post-quantum upgrade for blockchain security | cointelegraph | positief |\n| From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe | decrypt | neutraal |\n\n## Account (paper)\n\n- **Vrije balans:** 838,95 USD | **Equity:** 1.052,26 USD | **Dagresultaat:** -1.85%\n- **Gerealiseerd totaal:** +68,40 USD | **Fees betaald:** 19,62 USD | **Posities open:** 2\n\n## Prestatieverleden (leren van trades)\n\n- **Gesloten trades:** 23 | **Win-rate:** 52% | **Netto resultaat:** +43,00 USD (excl. fees, fees totaal 19,62 USD)\n- **Exits:** 15x model-close, 3x stop-loss, 5x take-profit | verliesreeks nu: 0, langste: 3\n\n| Coin | Richting | Size | Entry | Lev | Marge | Liq ~ | uPnL | SL | TP |\n|---|---|---|---|---|---|---|---|---|---|\n| BTC | short | 0,0117 | 45.000 | 5x | 104,93 | 53.099 | +1,52 | 45500.0 | 44248.75 |\n| ETH | short | 0,3706 | 1.415 | 5x | 104,90 | 1.670 | +1,96 | 1450.0 | 1363.3749999999998 |\n\n## Shadow-exitladder (Upgrade B, meekijkend)\n\n*R-gebaseerd exit-systeem in test: logt wat de ladder zou doen (BE-lock op +1R, trailing vanaf +2R) zonder iets uit te voeren. Het model ziet deze data bewust niet, zodat de vergelijking zuiver blijft.*\n\n| Coin | Richting | R nu | MFE-R | MAE-R | Fase | Shadow-SL | Status |\n|---|---|---|---|---|---|---|---|\n| BTC | short | 0,26 | 0,00 | 0,00 | initieel | 45.500 | ladder actief |\n| ETH | short | 0,15 | 0,00 | 0,00 | initieel | 1.450 | ladder actief |\n\n- Nog geen volledig vergeleken trades (30 gejournalaal; de vergelijking vult zich zodra ladder- en echte exit samenkomen).\n- Laatste schaduwevents: track-close BTC; track-open BTC; track-open ETH\n## Trailing-ladder (v2 exit-engine, live)\n\n*BE-lock op +be_lock_r, trailing vanaf +trail_start_r; de engine beheert de stops zelf.*\n\n| Coin | Richting | R nu | MFE-R | MAE-R | Fase | Ladder-SL |\n|---|---|---|---|---|---|---|\n| BTC | short | 0,26 | 0,35 | 0,00 | initieel | 45.500 |\n| ETH | short | 0,15 | 0,15 | 0,00 | initieel | 1.450 |\n\n## Beslissingen\n\n**Marktbeeld:** De markt vertoont een sterke bearish trend met extreme angst (Fear & Greed Index: 8/100). BTC, ETH en SOL handelen allemaal ver onder hun SMA20 en SMA50, met RSI-waarden in oversold gebied (BTC: 26.8, ETH: 32.3, SOL: 31.6). De 24u-prijzen zijn dalend, hoewel SOL een lichte stijging (+4.91%) laat zien. De open posities (BTC en ETH short) zijn winstgevend (+1.52 USD en +1.96 USD), maar de trend blijft dalend. Het nieuws is neutraal met een lichte negatieve bias, maar geen directe catalysatoren voor een ommekeer. De account heeft een dagverlies van -1.85%, maar dit is binnen de limieten.\n\nDe huidige short-posities op BTC en ETH zijn technisch nog steeds valide: de prijs blijft onder de SMA’s en de RSI is oversold, wat duidt op een doorzettende daling. SOL toont een lichte stijging, maar de trend blijft dalend en de RSI is nog steeds laag. Gezien de extreme angst in de markt en de bearish techniek, is het verantwoord om de bestaande short-posities aan te houden. Een nieuwe short op SOL wordt overwogen, maar de recente prestaties op SOL (verlies in 3 van de 4 trades) en de lichte stijging in prijs maken dit minder aantrekkelijk. Er wordt gekozen voor geen nieuwe posities, en de bestaande posities blijven open staan zolang de thesis intact is.\n\n**Uitgevoerd door de engine:**\n\n- geen acties deze cyclus\n\n**Belangrijkste risico's:**\n\n- Mogelijke short squeeze door extreme oversold condities (RSI < 30 voor alle coins)\n- Negatief nieuws (bv. regulatoire acties) kan de daling versnellen of een ommekeer teweegbrengen\n- Funding rates zijn positief (longs betalen shorts), wat de kosten voor shorts verhoogt\n- Dagverlieslimiet van 5% is nog niet bereikt, maar bij verdere daling kan dit snel gebeuren\n\n---\n*Paper-simulatie op basis van publieke Hyperliquid-data. Geen financieel advies; heuristische liquidatie- en fee-benadering, geen funding-simulatie.*"
+        "market_view": "De markt vertoont een sterke dalende correctie na een eerdere rally, met BTC, ETH en SOL allemaal onder hun SMA20 en SMA50. De RSI-waarden (38-40) duiden op oversold condities, maar de trend blijft bearish. De Fear & Greed Index staat op 8 (Extreme Fear), wat wijst op paniek in de markt. Het nieuws is overwegend neutraal met lichte negatieve ondertoon (gem. score -0.2). De account heeft een verliesreeks van 3 trades en de dagverlieslimiet (-4.66%) nadert de 5% drempel. Gezien de risicoregels (verliesreeks van 3+ halveert marge-limiet) en de current bearish setup, is voorzichtigheid geboden.",
+        "report_markdown": "# Hyperliquid Trading Agent - cyclusrapport\n\n**Tijd:** 2026-12-06T12:50:44.910949+00:00 | **Modus:** paper | **Model:** mistral-medium-latest | **Profiel:** balanced | **Cyclus:** 916\n\n## Markt\n\n| Coin | Prijs | 24u | Trend | RSI | Funding | Max lev |\n|---|---|---|---|---|---|---|\n| BTC | 46.772 | +13.27% | dalend | 38.1 | 1.25e-05 | 40 |\n| ETH | 1.443 | +12.61% | dalend | 39.7 | 1.25e-05 | 25 |\n| SOL | 61,48 | +14.07% | dalend | 38.2 | 1.25e-05 | 20 |\n\n## Sentiment\n\nFear & Greed Index: **8/100** (Extreme Fear), 1d -1,00, 7d -3,00.\n\n## Nieuws (laatste ~48 uur)\n\nSamenvatting: **neutraal** (gem. score -0.2, 1 positief / 3 negatief / 6 neutraal).\n\n| Kop | Bron | Sentiment |\n|---|---|---|\n| AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI | decrypt | neutraal |\n| Meta has cut 1.5M teen accounts following Australia social media ban: Reuters | cointelegraph | negatief |\n| OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat | cointelegraph | neutraal |\n| Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat | coindesk | neutraal |\n| Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP | decrypt | neutraal |\n| Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar | coindesk | neutraal |\n| If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know | decrypt | negatief |\n| Here’s what happened in crypto today | cointelegraph | neutraal |\n| FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns | coindesk | negatief |\n| Binance announces post-quantum upgrade for blockchain security | cointelegraph | positief |\n\n## Account (paper)\n\n- **Vrije balans:** 1.022,12 USD | **Equity:** 1.022,12 USD | **Dagresultaat:** -4.66%\n- **Gerealiseerd totaal:** +43,16 USD | **Fees betaald:** 21,04 USD | **Posities open:** 0\n\n## Prestatieverleden (leren van trades)\n\n- **Gesloten trades:** 24 | **Win-rate:** 50% | **Netto resultaat:** +20,23 USD (excl. fees, fees totaal 21,04 USD)\n- **Exits:** 16x model-close, 4x stop-loss, 4x take-profit | verliesreeks nu: 3, langste: 3\n**Lessen voor volgende trades:**\n- Verliesreeks van 3 trades op een rij: wees extra selectief en overweeg een kleinere margin_fraction tot de reeks gebroken is.\n\n## Shadow-exitladder (Upgrade B, meekijkend)\n\n*R-gebaseerd exit-systeem in test: logt wat de ladder zou doen (BE-lock op +1R, trailing vanaf +2R) zonder iets uit te voeren. Het model ziet deze data bewust niet, zodat de vergelijking zuiver blijft.*\n\n- Nog geen volledig vergeleken trades (30 gejournalaal; de vergelijking vult zich zodra ladder- en echte exit samenkomen).\n- Laatste schaduwevents: track-close BTC; track-close ETH; track-close SOL\n## Beslissingen\n\n**Marktbeeld:** De markt vertoont een sterke dalende correctie na een eerdere rally, met BTC, ETH en SOL allemaal onder hun SMA20 en SMA50. De RSI-waarden (38-40) duiden op oversold condities, maar de trend blijft bearish. De Fear & Greed Index staat op 8 (Extreme Fear), wat wijst op paniek in de markt. Het nieuws is overwegend neutraal met lichte negatieve ondertoon (gem. score -0.2). De account heeft een verliesreeks van 3 trades en de dagverlieslimiet (-4.66%) nadert de 5% drempel. Gezien de risicoregels (verliesreeks van 3+ halveert marge-limiet) en de current bearish setup, is voorzichtigheid geboden.\n\nDe markt is technisch oversold maar de trend blijft dalend. De verliesreeks van 3 trades en de naderende dagverlieslimiet (4.66% vs. 5% max) vereisen extra selectiviteit. SOL heeft historisch slecht gepresteerd in short-posities (-12.57 USD netto), terwijl ETH beter presteerde (+24.85 USD). BTC toont gemengde resultaten (+7.95 USD). Geen van de coins toont een duidelijke omkeersignaal (bv. bullish divergente RSI of prijsbounce boven SMA20). De ladder-engine beschermt open posities, maar nieuwe entries zijn risicovol door de verliesreeks en marktomstandigheden. Derhalve: geen nieuwe posities openen, wachten op duidelijke omkeersignalen of verbetering in sentiment.\n\n**Uitgevoerd door de engine:**\n\n- geen acties deze cyclus\n\n**Belangrijkste risico's:**\n\n- Verliesreeks van 3 trades (marge-limiet gehalveerd tot 5% van equity)\n- Dagverlies nadert 5% limiet (4.66%)\n- Bearish trend blijft intact ondanks oversold RSI\n- Negatief sentiment (Extreme Fear) kan leiden tot verdere paniekverkopen\n- SOL heeft slechte short-prestaties in het verleden\n\n---\n*Paper-simulatie op basis van publieke Hyperliquid-data. Geen financieel advies; heuristische liquidatie- en fee-benadering, geen funding-simulatie.*"
       }
     },
     {
@@ -3758,8 +3674,8 @@
         "day_key": "2026-12-06",
         "day_start_equity": 1000,
         "equity_high": 1000,
-        "cycles": 55,
-        "last_cycle_at": "2026-12-06T08:05:39.732316+00:00",
+        "cycles": 56,
+        "last_cycle_at": "2026-12-06T12:05:01.132988+00:00",
         "halted": false,
         "halt_reason": null,
         "shadow_b": {
@@ -3772,14 +3688,14 @@
         }
       },
       "last_cycle": {
-        "cycle": 55,
-        "at": "2026-12-06T08:05:39.732316+00:00",
+        "cycle": 56,
+        "at": "2026-12-06T12:05:01.132988+00:00",
         "equity": 1000,
         "day_pnl_pct": 0,
         "open_positions": 0,
         "events": [],
-        "market_view": "De markt vertoont een sterke dalende trend op alle major coins (BTC, ETH, AVAX, LINK) met RSI-waarden in oversold gebied (22-31), wat duidt op oververkoop maar nog geen duidelijke omkeersignalen. SOL is de enige uitschieters met een +3.37% 24u-stijging, maar de trend blijft dalend (RSI 31). SMA20 ligt onder SMA50 voor alle coins, bevestigend de bearish structuur op dagbasis. Fear & Greed Index staat op 8 (Extreme Fear), wat kan wijzen op mogelijke bodemvorming, maar technisch is er nog geen bevestiging van een ommekeer. Funding rates zijn neutraal tot licht negatief (AVAX), wat geen extreme short-bias aangeeft. Nieuws is overwegend neutraal met lichte negatieve ondertoon (FinCEN, AI-hack risico's), maar geen acute catalysators voor een rally of crash.",
-        "report_markdown": "# Hyperliquid Swing Trading Agent - cyclusrapport\n\n**Tijd:** 2026-12-06T08:05:39.732316+00:00 | **Modus:** paper | **Model:** mistral-medium-latest | **Profiel:** balanced | **Cyclus:** 55\n\n## Markt\n\n| Coin | Prijs | 24u | Trend | RSI | Funding | Max lev |\n|---|---|---|---|---|---|---|\n| AVAX | 5,47 | -0.55% | dalend | 29.1 | -5.3138e-06 | 10 |\n| BTC | 44.094 | -1.95% | dalend | 22.7 | 1.25e-05 | 40 |\n| ETH | 1.406 | -0.11% | dalend | 31.8 | 1.25e-05 | 25 |\n| LINK | 7,38 | -2.41% | dalend | 26.8 | 1.25e-05 | 10 |\n| SOL | 59,56 | +3.37% | dalend | 31.0 | 1.25e-05 | 20 |\n\n## Sentiment\n\nFear & Greed Index: **8/100** (Extreme Fear), 1d -1,00, 7d -3,00.\n\n## Nieuws (laatste ~48 uur)\n\nSamenvatting: **neutraal** (gem. score -0.1, 1 positief / 2 negatief / 7 neutraal).\n\n| Kop | Bron | Sentiment |\n|---|---|---|\n| OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat | cointelegraph | neutraal |\n| Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat | coindesk | neutraal |\n| Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP | decrypt | neutraal |\n| Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar | coindesk | neutraal |\n| If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know | decrypt | negatief |\n| Here’s what happened in crypto today | cointelegraph | neutraal |\n| FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns | coindesk | negatief |\n| Binance announces post-quantum upgrade for blockchain security | cointelegraph | positief |\n| From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe | decrypt | neutraal |\n| Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper | coindesk | neutraal |\n\n## Account (paper)\n\n- **Vrije balans:** 1.000,00 USD | **Equity:** 1.000,00 USD | **Dagresultaat:** +0.00%\n- **Gerealiseerd totaal:** 0,00 USD | **Fees betaald:** 0,00 USD | **Posities open:** 0\n\n## Beslissingen\n\n**Marktbeeld:** De markt vertoont een sterke dalende trend op alle major coins (BTC, ETH, AVAX, LINK) met RSI-waarden in oversold gebied (22-31), wat duidt op oververkoop maar nog geen duidelijke omkeersignalen. SOL is de enige uitschieters met een +3.37% 24u-stijging, maar de trend blijft dalend (RSI 31). SMA20 ligt onder SMA50 voor alle coins, bevestigend de bearish structuur op dagbasis. Fear & Greed Index staat op 8 (Extreme Fear), wat kan wijzen op mogelijke bodemvorming, maar technisch is er nog geen bevestiging van een ommekeer. Funding rates zijn neutraal tot licht negatief (AVAX), wat geen extreme short-bias aangeeft. Nieuws is overwegend neutraal met lichte negatieve ondertoon (FinCEN, AI-hack risico's), maar geen acute catalysators voor een rally of crash.\n\nGeen van de coins toont een duidelijke swing-setup die voldoet aan de criteria (met de trend mee op 4h-structuur, terugtest van niveau). AVAX en LINK zijn sterk oversold (RSI <30) maar de trend is nog steeds dalend zonder bevestiging van een ommekeer (bv. bullish divergente of break boven SMA20). BTC en ETH volgen dezelfde structuur. SOL toont een lichte rebound (+3.37%) maar de RSI (31) en dalende SMA20/SMA50 geven geen vertrouwen voor een duurzame stijging. Geen posities open, dus geen actie nodig. Wachten op bevestiging van een trendomkeer (bv. close boven SMA20 met volume) of een duidelijke short-setup bij een pullback in een dalende trend.\n\n**Uitgevoerd door de engine:**\n\n- geen acties deze cyclus\n\n**Belangrijkste risico's:**\n\n- Verder dalende markt door macro-onzekerheid (bv. regulatoire acties zoals FinCEN/MEXC)\n- Valse breakouts in oversold condities (RSI <30 kan nog dieper gaan)\n- Lage liquiditeit door Extreme Fear kan leiden tot onvoorspelbare moves\n- Funding rates kunnen plotseling negatiever worden, wat short-pressure verhoogt\n\n---\n*Paper-simulatie op basis van publieke Hyperliquid-data. Geen financieel advies; heuristische liquidatie- en fee-benadering, geen funding-simulatie.*"
+        "market_view": "De markt vertoont een dalende trend op dagbasis voor alle coins, met RSI-waarden in oversold gebied (28-35) wat wijst op mogelijke kortetermijnvermoeidheid. De SMA20 ligt onder de SMA50 voor alle assets, bevestigend de bearish structuur. De Fear & Greed Index staat op 8 (Extreme Fear), wat vaak een contrair signaal kan zijn. Funding rates zijn overwegend negatief (AVAX, LINK, SOL), wat duidt op short-druk. Echter, de 24u % veranderingen zijn positief (AVAX +4.17%, BTC +5.23%, ETH +3.79%, SOL +7.68%), wat een dead-cat bounce kan zijn in een dalende trend. Het nieuws is neutraal met lichte negatieve bias, maar geen structurele game-changers.",
+        "report_markdown": "# Hyperliquid Swing Trading Agent - cyclusrapport\n\n**Tijd:** 2026-12-06T12:05:01.132988+00:00 | **Modus:** paper | **Model:** mistral-medium-latest | **Profiel:** balanced | **Cyclus:** 56\n\n## Markt\n\n| Coin | Prijs | 24u | Trend | RSI | Funding | Max lev |\n|---|---|---|---|---|---|---|\n| AVAX | 5,51 | +4.17% | dalend | 33.4 | -2.05823e-05 | 10 |\n| BTC | 44.926 | +5.23% | dalend | 29.9 | 1.25e-05 | 40 |\n| ETH | 1.404 | +3.79% | dalend | 34.5 | 1.25e-05 | 25 |\n| LINK | 7,40 | +1.55% | dalend | 28.3 | -7.5599e-06 | 10 |\n| SOL | 60,06 | +7.68% | dalend | 34.2 | -4.4603e-06 | 20 |\n\n## Sentiment\n\nFear & Greed Index: **8/100** (Extreme Fear), 1d -1,00, 7d -3,00.\n\n## Nieuws (laatste ~48 uur)\n\nSamenvatting: **neutraal** (gem. score -0.2, 1 positief / 3 negatief / 6 neutraal).\n\n| Kop | Bron | Sentiment |\n|---|---|---|\n| AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI | decrypt | neutraal |\n| Meta has cut 1.5M teen accounts following Australia social media ban: Reuters | cointelegraph | negatief |\n| OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat | cointelegraph | neutraal |\n| Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat | coindesk | neutraal |\n| Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP | decrypt | neutraal |\n| Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar | coindesk | neutraal |\n| If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know | decrypt | negatief |\n| Here’s what happened in crypto today | cointelegraph | neutraal |\n| FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns | coindesk | negatief |\n| Binance announces post-quantum upgrade for blockchain security | cointelegraph | positief |\n\n## Account (paper)\n\n- **Vrije balans:** 1.000,00 USD | **Equity:** 1.000,00 USD | **Dagresultaat:** +0.00%\n- **Gerealiseerd totaal:** 0,00 USD | **Fees betaald:** 0,00 USD | **Posities open:** 0\n\n## Beslissingen\n\n**Marktbeeld:** De markt vertoont een dalende trend op dagbasis voor alle coins, met RSI-waarden in oversold gebied (28-35) wat wijst op mogelijke kortetermijnvermoeidheid. De SMA20 ligt onder de SMA50 voor alle assets, bevestigend de bearish structuur. De Fear & Greed Index staat op 8 (Extreme Fear), wat vaak een contrair signaal kan zijn. Funding rates zijn overwegend negatief (AVAX, LINK, SOL), wat duidt op short-druk. Echter, de 24u % veranderingen zijn positief (AVAX +4.17%, BTC +5.23%, ETH +3.79%, SOL +7.68%), wat een dead-cat bounce kan zijn in een dalende trend. Het nieuws is neutraal met lichte negatieve bias, maar geen structurele game-changers.\n\nGeen van de coins toont een duidelijke swing-setup met bevestigde trendomkering. De dalende trend (SMA20 < SMA50) en oversold RSI suggereren dat een bounce mogelijk is, maar zonder structurele bevestiging (bv. bullish engulfing op 4h met volume, of breuk boven SMA20) is het risico op een valse break te hoog. SOL en AVAX hebben de sterkste 24u-rally, maar de trend blijft dalend. BTC en ETH zijn nog steeds ver onder hun SMA20/SMA50. LINK toont zwakte met de laagste RSI (28.3) en een dalende trend. Geen van de coins voldoet aan de criteria voor een swing-entry (met de trend mee op terugtest van 4h-niveau). Het is beter om af te wachten tot er een duidelijke structuurbreuk of trendbevestiging is.\n\n**Uitgevoerd door de engine:**\n\n- geen acties deze cyclus\n\n**Belangrijkste risico's:**\n\n- Valse breakouts in oversold condities (dead-cat bounces)\n- Macro-risico's (bv. regulatoire acties, zoals MEXC-nieuws) die de markt verder kunnen drukken\n- Lage liquiditeit in het weekend kan volatiliteit vergroten\n- Funding rates kunnen snel omslaan en short-squeezes triggeren\n\n---\n*Paper-simulatie op basis van publieke Hyperliquid-data. Geen financieel advies; heuristische liquidatie- en fee-benadering, geen funding-simulatie.*"
       }
     },
     {
@@ -3791,8 +3707,26 @@
       },
       "account": {
         "started_at": "2026-11-28T07:59:16.128318+00:00",
-        "balance": 997.6160792464636,
-        "positions": {},
+        "balance": 897.719793151119,
+        "positions": {
+          "AVAX": {
+            "coin": "AVAX",
+            "side": "long",
+            "carry": true,
+            "size": 54.32652455508062,
+            "notional": 299.28482377393914,
+            "entry_price": 5.509,
+            "leverage": 3,
+            "margin": 99.76160792464637,
+            "liq_price": null,
+            "stop_loss": null,
+            "take_profit": null,
+            "funding_at_entry": -0.0000205823,
+            "funding_accrued": 0,
+            "last_accrual_at": "2026-12-06T12:05:01.787007+00:00",
+            "opened_at": "2026-12-06T12:05:01.787007+00:00"
+          }
+        },
         "trades": [
           {
             "coin": "AVAX",
@@ -4049,15 +3983,31 @@
             "fee": 0.14048010106699393,
             "at": "2026-12-05T20:05:02.116919+00:00",
             "reason": "funding-tegenwind: rate 1.250e-05 staat tegen de long-carry in"
+          },
+          {
+            "coin": "AVAX",
+            "side": "long",
+            "action": "open",
+            "price": 5.509,
+            "size": 54.32652455508062,
+            "notional": 299.28482377393914,
+            "leverage": 3,
+            "margin": 99.76160792464637,
+            "pnl": null,
+            "fee": 0.13467817069827262,
+            "at": "2026-12-06T12:05:01.787007+00:00",
+            "reason": "Opbouwende negatieve funding (-2.058e-05/uur, ~-18%/jaar) overschrijdt drempel (1.5e-05). Carry-inkomsten (~0.018%/uur op notional) dekken round-trip fees (0.09%) ruimschoots. Historisch succesvol met AVAX long-carry (5/9 winstgevend).",
+            "carry": true,
+            "funding_at_entry": -0.0000205823
           }
         ],
         "realized_pnl": 0.04097965130144975,
-        "fees_paid": 2.4249004048376617,
+        "fees_paid": 2.559578575535934,
         "day_key": "2026-12-06",
         "day_start_equity": 997.6160792464636,
         "equity_high": 1000,
-        "cycles": 54,
-        "last_cycle_at": "2026-12-06T08:05:02.108345+00:00",
+        "cycles": 55,
+        "last_cycle_at": "2026-12-06T12:05:01.787007+00:00",
         "halted": false,
         "halt_reason": null,
         "funding_history": {
@@ -4093,6 +4043,10 @@
             {
               "at": "2026-12-06T08:05:02.108345+00:00",
               "rate": -0.0000034216
+            },
+            {
+              "at": "2026-12-06T12:05:01.787007+00:00",
+              "rate": -0.0000205823
             }
           ],
           "BTC": [
@@ -4126,6 +4080,10 @@
             },
             {
               "at": "2026-12-06T08:05:02.108345+00:00",
+              "rate": 0.0000125
+            },
+            {
+              "at": "2026-12-06T12:05:01.787007+00:00",
               "rate": 0.0000125
             }
           ],
@@ -4161,6 +4119,10 @@
             {
               "at": "2026-12-06T08:05:02.108345+00:00",
               "rate": 0.0000125
+            },
+            {
+              "at": "2026-12-06T12:05:01.787007+00:00",
+              "rate": 0.0000125
             }
           ],
           "LINK": [
@@ -4195,6 +4157,10 @@
             {
               "at": "2026-12-06T08:05:02.108345+00:00",
               "rate": 0.0000125
+            },
+            {
+              "at": "2026-12-06T12:05:01.787007+00:00",
+              "rate": -0.0000075599
             }
           ],
           "SOL": [
@@ -4229,6 +4195,10 @@
             {
               "at": "2026-12-06T08:05:02.108345+00:00",
               "rate": 0.0000125
+            },
+            {
+              "at": "2026-12-06T12:05:01.787007+00:00",
+              "rate": -0.0000044603
             }
           ]
         },
@@ -4242,19 +4212,36 @@
         }
       },
       "last_cycle": {
-        "cycle": 54,
-        "at": "2026-12-06T08:05:02.108345+00:00",
-        "equity": 997.62,
-        "day_pnl_pct": 0,
-        "open_positions": 0,
-        "events": [],
-        "market_view": "De markt vertoont een sterke dalende trend met extreme angst (Fear & Greed Index: 8/100). Alle coins in het universum hebben negatieve of lage positieve 24u rendementen, met RSI-waarden onder 35 (oversold). Funding rates zijn gemengd: AVAX heeft een negatieve funding (-3.422e-06/uur, ~-3.0%/jaar), terwijl BTC, ETH, LINK en SOL positieve funding (~11.0%/jaar) hebben. De funding-historie toont dat AVAX recent negatieve funding had die nu afneemt, terwijl de andere coins stabiel positieve funding behouden. Het nieuws is neutraal met een lichte negatieve bias, maar geen directe catalysators voor richting.",
-        "report_markdown": "# Hyperliquid Funding Trading Agent - cyclusrapport\n\n**Tijd:** 2026-12-06T08:05:02.108345+00:00 | **Modus:** paper | **Model:** mistral-medium-latest | **Profiel:** balanced | **Cyclus:** 54\n\n## Markt\n\n| Coin | Prijs | 24u | Trend | RSI | Funding | Max lev |\n|---|---|---|---|---|---|---|\n| AVAX | 5,47 | -0.48% | dalend | 29.1 | -3.4216e-06 | 10 |\n| BTC | 44.126 | -1.88% | dalend | 23.0 | 1.25e-05 | 40 |\n| ETH | 1.408 | +0.02% | dalend | 32.1 | 1.25e-05 | 25 |\n| LINK | 7,39 | -2.35% | dalend | 26.9 | 1.25e-05 | 10 |\n| SOL | 59,53 | +3.33% | dalend | 31.0 | 1.25e-05 | 20 |\n\n## Funding\n\n| Coin | Funding/uur | ~% per jaar | Trend (recente rates) |\n|---|---|---|---|\n| AVAX | -3.422e-06 | -3.0% | 6.72e-07 -> -1.05e-05 -> -1.37e-05 -> -3.42e-06 |\n| BTC | 1.250e-05 | 11.0% | 1.25e-05 -> 1.25e-05 -> 1.25e-05 -> 1.25e-05 |\n| ETH | 1.250e-05 | 11.0% | 1.25e-05 -> 1.25e-05 -> 1.09e-05 -> 1.25e-05 |\n| LINK | 1.250e-05 | 11.0% | 1.25e-05 -> -6.79e-06 -> 5.15e-06 -> 1.25e-05 |\n| SOL | 1.250e-05 | 11.0% | 1.25e-05 -> 1.25e-05 -> 2.04e-06 -> 1.25e-05 |\n\n## Sentiment\n\nFear & Greed Index: **8/100** (Extreme Fear), 1d -1,00, 7d -3,00.\n\n## Nieuws (laatste ~48 uur)\n\nSamenvatting: **neutraal** (gem. score -0.1, 1 positief / 2 negatief / 7 neutraal).\n\n| Kop | Bron | Sentiment |\n|---|---|---|\n| OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat | cointelegraph | neutraal |\n| Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat | coindesk | neutraal |\n| Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP | decrypt | neutraal |\n| Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar | coindesk | neutraal |\n| If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know | decrypt | negatief |\n| Here’s what happened in crypto today | cointelegraph | neutraal |\n| FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns | coindesk | negatief |\n| Binance announces post-quantum upgrade for blockchain security | cointelegraph | positief |\n| From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe | decrypt | neutraal |\n| Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper | coindesk | neutraal |\n\n## Account (paper)\n\n- **Vrije balans:** 997,62 USD | **Equity:** 997,62 USD | **Dagresultaat:** +0.00%\n- **Gerealiseerd totaal:** +0,04 USD | **Fees betaald:** 2,42 USD | **Posities open:** 0\n\n## Prestatieverleden (leren van trades)\n\n- **Gesloten trades:** 9 | **Win-rate:** 56% | **Netto resultaat:** +0,06 USD (excl. fees, fees totaal 2,42 USD)\n- **Exits:** 9x model-close | verliesreeks nu: 2, langste: 2\n\n## Beslissingen\n\n**Marktbeeld:** De markt vertoont een sterke dalende trend met extreme angst (Fear & Greed Index: 8/100). Alle coins in het universum hebben negatieve of lage positieve 24u rendementen, met RSI-waarden onder 35 (oversold). Funding rates zijn gemengd: AVAX heeft een negatieve funding (-3.422e-06/uur, ~-3.0%/jaar), terwijl BTC, ETH, LINK en SOL positieve funding (~11.0%/jaar) hebben. De funding-historie toont dat AVAX recent negatieve funding had die nu afneemt, terwijl de andere coins stabiel positieve funding behouden. Het nieuws is neutraal met een lichte negatieve bias, maar geen directe catalysators voor richting.\n\nDe strategie is gericht op het oogsten van funding-inkomsten via delta-neutrale carry-posities. Alleen AVAX heeft momenteel een negatieve funding rate (-3.422e-05/uur) die onder de entry-drempel van 1.5e-05/uur ligt, maar de opbouwende trend in de funding-historie (recent: -1.048e-05, -1.372e-05) suggereert dat de negatieve funding aan het afnemen is. De andere coins (BTC, ETH, LINK, SOL) hebben positieve funding (~11.0%/jaar), wat betekent dat longs betalen aan shorts. Echter, de funding-drempel van 1.5e-05/uur wordt niet overschreden door de positieve rates (1.25e-05/uur), dus geen van deze coins voldoet aan de entryvoorwaarden. Geen van de open posities in het verleden heeft momenteel een actieve positie, dus er hoeven geen posities gesloten te worden. Conclusie: geen actie is vereist, omdat geen van de coins voldoet aan de funding-drempel voor een nieuwe carry-positie.\n\n**Uitgevoerd door de engine:**\n\n- geen acties deze cyclus\n\n**Belangrijkste risico's:**\n\n- Funding rates kunnen snel veranderen, vooral in een markt met extreme angst.\n- De dalende trend en lage RSI-waarden kunnen leiden tot een short squeeze, wat de funding rates beïnvloedt.\n- Nieuws over regulatoire acties (bv. FinCEN en MEXC) kan de marktvolatiliteit verhogen.\n- De account heeft een verliesreeks van 2, wat kan leiden tot voorzichtigheid in nieuwe entries.\n\n---\n*Paper-simulatie op basis van publieke Hyperliquid-data. Geen financieel advies; markt-neutrale carry-aanname: prijs-PnL nul, funding-inkomsten gesimuleerd op de actuele rate per uur, taker fees 0,045% per kant.*"
+        "cycle": 55,
+        "at": "2026-12-06T12:05:01.787007+00:00",
+        "equity": 997.48,
+        "day_pnl_pct": -0.01,
+        "open_positions": 1,
+        "events": [
+          {
+            "type": "open",
+            "coin": "AVAX",
+            "side": "long",
+            "price": 5.509,
+            "size": 54.32652455508062,
+            "leverage": 3,
+            "margin": 99.76160792464637,
+            "fee": 0.13467817069827262
+          },
+          {
+            "type": "rejected",
+            "coin": "LINK",
+            "action": "open",
+            "reason": "funding-throttle: |-7.560e-06| onder de entry-drempel 1.500e-05 voor LINK"
+          }
+        ],
+        "market_view": "De markt vertoont extreme angst (Fear & Greed Index: 8/100) met dalende trends op alle coins, maar de focus ligt op funding-rates voor carry-trading. AVAX en LINK hebben opbouwende negatieve funding (long-kant voordelig), terwijl BTC en ETH positieve funding hebben (short-kant voordelig). SOL heeft licht negatieve funding, maar de opbouw is minder duidelijk. De RSI-waarden (28-34) duiden op oversold condities, maar dit is irrelevant voor delta-neutrale carry-strategieën.",
+        "report_markdown": "# Hyperliquid Funding Trading Agent - cyclusrapport\n\n**Tijd:** 2026-12-06T12:05:01.787007+00:00 | **Modus:** paper | **Model:** mistral-medium-latest | **Profiel:** balanced | **Cyclus:** 55\n\n## Markt\n\n| Coin | Prijs | 24u | Trend | RSI | Funding | Max lev |\n|---|---|---|---|---|---|---|\n| AVAX | 5,51 | +4.17% | dalend | 33.4 | -2.05823e-05 | 10 |\n| BTC | 44.926 | +5.23% | dalend | 29.9 | 1.25e-05 | 40 |\n| ETH | 1.404 | +3.79% | dalend | 34.5 | 1.25e-05 | 25 |\n| LINK | 7,40 | +1.55% | dalend | 28.3 | -7.5599e-06 | 10 |\n| SOL | 60,06 | +7.68% | dalend | 34.2 | -4.4603e-06 | 20 |\n\n## Funding\n\n| Coin | Funding/uur | ~% per jaar | Trend (recente rates) |\n|---|---|---|---|\n| AVAX | -2.058e-05 | -18.0% | -1.05e-05 -> -1.37e-05 -> -3.42e-06 -> -2.06e-05 |\n| BTC | 1.250e-05 | 11.0% | 1.25e-05 -> 1.25e-05 -> 1.25e-05 -> 1.25e-05 |\n| ETH | 1.250e-05 | 11.0% | 1.25e-05 -> 1.09e-05 -> 1.25e-05 -> 1.25e-05 |\n| LINK | -7.560e-06 | -6.6% | -6.79e-06 -> 5.15e-06 -> 1.25e-05 -> -7.56e-06 |\n| SOL | -4.460e-06 | -3.9% | 1.25e-05 -> 2.04e-06 -> 1.25e-05 -> -4.46e-06 |\n\n## Sentiment\n\nFear & Greed Index: **8/100** (Extreme Fear), 1d -1,00, 7d -3,00.\n\n## Nieuws (laatste ~48 uur)\n\nSamenvatting: **neutraal** (gem. score -0.2, 1 positief / 3 negatief / 6 neutraal).\n\n| Kop | Bron | Sentiment |\n|---|---|---|\n| AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI | decrypt | neutraal |\n| Meta has cut 1.5M teen accounts following Australia social media ban: Reuters | cointelegraph | negatief |\n| OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat | cointelegraph | neutraal |\n| Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat | coindesk | neutraal |\n| Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP | decrypt | neutraal |\n| Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar | coindesk | neutraal |\n| If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know | decrypt | negatief |\n| Here’s what happened in crypto today | cointelegraph | neutraal |\n| FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns | coindesk | negatief |\n| Binance announces post-quantum upgrade for blockchain security | cointelegraph | positief |\n\n## Account (paper)\n\n- **Vrije balans:** 897,72 USD | **Equity:** 997,48 USD | **Dagresultaat:** -0.01%\n- **Gerealiseerd totaal:** +0,04 USD | **Fees betaald:** 2,56 USD | **Posities open:** 1\n\n## Prestatieverleden (leren van trades)\n\n- **Gesloten trades:** 9 | **Win-rate:** 56% | **Netto resultaat:** +0,06 USD (excl. fees, fees totaal 2,56 USD)\n- **Exits:** 9x model-close | verliesreeks nu: 2, langste: 2\n\n| Coin | Richting | Size | Entry | Lev | Marge | Liq ~ | uPnL | SL | TP |\n|---|---|---|---|---|---|---|---|---|---|\n| AVAX | long | 54,3265 | 5,51 | 3x | 99,76 | - | 0,00 | - | - |\n\n## Beslissingen\n\n**Marktbeeld:** De markt vertoont extreme angst (Fear & Greed Index: 8/100) met dalende trends op alle coins, maar de focus ligt op funding-rates voor carry-trading. AVAX en LINK hebben opbouwende negatieve funding (long-kant voordelig), terwijl BTC en ETH positieve funding hebben (short-kant voordelig). SOL heeft licht negatieve funding, maar de opbouw is minder duidelijk. De RSI-waarden (28-34) duiden op oversold condities, maar dit is irrelevant voor delta-neutrale carry-strategieën.\n\nSelectie gebaseerd op funding-rates die de entry-drempel (1.5e-05/uur) overschrijden en opbouwend zijn. AVAX (-2.058e-05, ~-18%/jaar) en LINK (-7.56e-06, ~-6.6%/jaar) hebben negatieve funding met opbouwende trend, wat long-carry voordelig maakt. BTC (1.25e-05, ~11%/jaar) en ETH (1.25e-05, ~11%/jaar) hebben positieve funding, maar de rate is stabiel en niet opbouwend – hierdoor voldoen ze niet aan de entry-voorwaarden voor short-carry (geen opbouwende trend). SOL (-4.46e-06, ~-3.9%/jaar) heeft te lage absolute funding. Alleen AVAX en LINK voldoen aan de criteria voor een long-carry openen. Geen open posities momenteel, dus geen closes nodig.\n\n**Uitgevoerd door de engine:**\n\n- OPEN AVAX long @ 5,51 (3x, marge 99,76 USD)\n- GEWEIGERD open LINK: funding-throttle: |-7.560e-06| onder de entry-drempel 1.500e-05 voor LINK\n\n**Belangrijkste risico's:**\n\n- Funding-rates kunnen snel normaliseren (bv. door marktcalmering of arbitrage)\n- Extreme Fear-sentiment kan leiden tot plotselinge prijsbewegingen (irrelevant voor delta-neutrale carry, maar kan funding beïnvloeden)\n- Lage liquiditeit in AVAX/LINK kan spread en slippage vergroten bij openen/sluiten\n- Account heeft een verliesreeks van 2 trades; selectiviteit is cruciaal om verdere verliezen te voorkomen\n\n---\n*Paper-simulatie op basis van publieke Hyperliquid-data. Geen financieel advies; markt-neutrale carry-aanname: prijs-PnL nul, funding-inkomsten gesimuleerd op de actuele rate per uur, taker fees 0,045% per kant.*"
       }
     },
     {
       "name": "v5-15min-regime",
-      "role": "15-min regime (BTC/ETH/SOL + dynamische top-liquiditeits-coin)",
+      "role": "15-min regime-classifier (BTC/ETH/SOL + dynamische coin)",
       "execution_id": "8d77be6107f45363977429cf3424079faff726fdc0955aa7999e2f154922a5ab",
       "meta": {
         "cycle_seconds": 900
@@ -5087,8 +5074,8 @@
         "day_key": "2026-12-06",
         "day_start_equity": 993.5457242089167,
         "equity_high": 1010.7100531039664,
-        "cycles": 483,
-        "last_cycle_at": "2026-12-06T10:58:00.107337+00:00",
+        "cycles": 491,
+        "last_cycle_at": "2026-12-06T12:45:04.274593+00:00",
         "halted": false,
         "halt_reason": null,
         "shadow_b": {
@@ -6186,14 +6173,14 @@
         ]
       },
       "last_cycle": {
-        "cycle": 483,
-        "at": "2026-12-06T10:58:00.107337+00:00",
+        "cycle": 491,
+        "at": "2026-12-06T12:45:04.274593+00:00",
         "equity": 992.84,
         "day_pnl_pct": -0.07,
         "open_positions": 0,
         "events": [],
-        "market_view": "De markt vertoont een opwaartse trend voor alle coins (BTC, ETH, HYPE, SOL) met CALM-regimes, maar de RSI-waarden zijn extreem hoog (BTC: 92.7, HYPE: 80.5), wat wijst op overbought condities. De Fear & Greed Index staat op 8 (Extreme Fear), wat contrair kan zijn. De laatste trades tonen een verliesreeks van 4 en een lage win-rate (25%), dus selectiviteit is cruciaal. De SMA20 en SMA50 bevestigen de opwaartse trend, maar de hoge RSI en volatiele bewegingen in HYPE (24u +9.06%) vragen om voorzichtigheid.",
-        "report_markdown": "# Hyperliquid Trading Agent - cyclusrapport\n\n**Tijd:** 2026-12-06T10:58:00.107337+00:00 | **Modus:** paper | **Model:** mistral-medium-latest | **Profiel:** balanced | **Cyclus:** 483\n\n## Markt\n\n| Coin | Prijs | 24u | Trend | RSI | Funding | Max lev |\n|---|---|---|---|---|---|---|\n| BTC | 44.950 | +1.87% | stijgend | 92.7 | 1.25e-05 | 40 |\n| ETH | 1.413 | +0.97% | stijgend | 75.7 | 1.25e-05 | 25 |\n| HYPE | 62,41 | +9.06% | stijgend | 80.5 | 1.25e-05 | 10 |\n| SOL | 59,92 | +5.68% | stijgend | 72.7 | 3.592e-06 | 20 |\n\n**Dynamisch universum deze cyclus:** HYPE (gekozen op hoogste 24u USD-volume, memecoins uitgesloten)\n\n## Regimes (v5)\n\n| Coin | Regime | Trend | Vol | Vol-ratio | 6-bar |\n|---|---|---|---|---|---|\n| BTC | **CALM** | up | 0.293% | 0.458 | 2.08% |\n| ETH | **CALM** | up | 0.257% | 0.364 | 1.262% |\n| HYPE | **CALM** | up | 0.603% | 0.755 | 2.853% |\n| SOL | **CALM** | up | 0.309% | 0.494 | 1.796% |\n\n## Sentiment\n\nFear & Greed Index: **8/100** (Extreme Fear), 1d -1,00, 7d -3,00.\n\n## Nieuws (laatste ~48 uur)\n\nSamenvatting: **neutraal** (gem. score -0.2, 1 positief / 3 negatief / 6 neutraal).\n\n| Kop | Bron | Sentiment |\n|---|---|---|\n| Meta has cut 1.5M teen accounts following Australia social media ban: Reuters | cointelegraph | negatief |\n| OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat | cointelegraph | neutraal |\n| Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat | coindesk | neutraal |\n| Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP | decrypt | neutraal |\n| Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar | coindesk | neutraal |\n| If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know | decrypt | negatief |\n| Here’s what happened in crypto today | cointelegraph | neutraal |\n| FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns | coindesk | negatief |\n| Binance announces post-quantum upgrade for blockchain security | cointelegraph | positief |\n| From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe | decrypt | neutraal |\n\n## Account (paper)\n\n- **Vrije balans:** 992,84 USD | **Equity:** 992,84 USD | **Dagresultaat:** -0.07%\n- **Gerealiseerd totaal:** -0,35 USD | **Fees betaald:** 6,81 USD | **Posities open:** 0\n\n## Prestatieverleden (leren van trades)\n\n- **Gesloten trades:** 24 | **Win-rate:** 25% | **Netto resultaat:** -8,78 USD (excl. fees, fees totaal 6,81 USD)\n- **Exits:** 14x model-close, 6x stop-loss, 4x take-profit | verliesreeks nu: 4, langste: 6\n**Lessen voor volgende trades:**\n- Verliesreeks van 4 trades op een rij: wees extra selectief en overweeg een kleinere margin_fraction tot de reeks gebroken is.\n- long-trades hebben tot nu toe netto verlies opgeleverd (9 trades, -1,35 USD): vraag een sterker bevestigd signaal voordat je weer long opent.\n- short-trades hebben tot nu toe netto verlies opgeleverd (15 trades, -7,43 USD): vraag een sterker bevestigd signaal voordat je weer short opent.\n- Win-rate is 25% over 24 trades: verscherp je entry-criteria en wacht op duidelijke bevestiging.\n\n## Shadow-exitladder (Upgrade B, meekijkend)\n\n*R-gebaseerd exit-systeem in test: logt wat de ladder zou doen (BE-lock op +1R, trailing vanaf +2R) zonder iets uit te voeren. Het model ziet deze data bewust niet, zodat de vergelijking zuiver blijft.*\n\n- Nog geen volledig vergeleken trades (30 gejournalaal; de vergelijking vult zich zodra ladder- en echte exit samenkomen).\n- Laatste schaduwevents: track-close HYPE; track-open SOL; track-close SOL\n## Beslissingen\n\n**Marktbeeld:** De markt vertoont een opwaartse trend voor alle coins (BTC, ETH, HYPE, SOL) met CALM-regimes, maar de RSI-waarden zijn extreem hoog (BTC: 92.7, HYPE: 80.5), wat wijst op overbought condities. De Fear & Greed Index staat op 8 (Extreme Fear), wat contrair kan zijn. De laatste trades tonen een verliesreeks van 4 en een lage win-rate (25%), dus selectiviteit is cruciaal. De SMA20 en SMA50 bevestigen de opwaartse trend, maar de hoge RSI en volatiele bewegingen in HYPE (24u +9.06%) vragen om voorzichtigheid.\n\nGeen nieuwe posities openen vanwege: (1) overbought signalen (RSI > 70 voor alle coins behalve SOL), (2) verliesreeks van 4 trades en lage win-rate, (3) Extreme Fear in sentiment kan leiden tot plotselinge correcties. Bestaande posities zijn er niet, dus geen actie nodig. Wacht op pullbacks naar SMA20 of duidelijke bevestiging van trendvoortzetting met lagere RSI.\n\n**Uitgevoerd door de engine:**\n\n- geen acties deze cyclus\n\n**Belangrijkste risico's:**\n\n- Overbought condities (RSI > 70 voor BTC, ETH, HYPE)\n- Verliesreeks van 4 trades en lage win-rate (25%)\n- Extreme Fear (8/100) kan leiden tot plotselinge dalingen\n- Hoge volatiliteit in HYPE (+9.06% 24u) met RSI 80.5\n- Funding rates zijn positief (longs betalen shorts), wat kan leiden tot liquidaties bij trendomkering\n\n---\n*Paper-simulatie op basis van publieke Hyperliquid-data. Geen financieel advies; heuristische liquidatie- en fee-benadering, geen funding-simulatie.*"
+        "market_view": "De markt vertoont een sterke opwaartse trend voor alle coins (BTC +10.87%, ETH +8.71%, HYPE +11.06%, SOL +11.54%) met hoge RSI-waarden (BTC 92.9, ETH 84.5, SOL 88.0), wat duidt op overbought condities. Alle coins zijn geclassificeerd als CALM-regime met opwaartse trend. De Fear & Greed Index staat op 8 (Extreme Fear), wat contrair kan zijn ten opzichte van de sterke prijsstijgingen. Het nieuws is overwegend neutraal met een lichte negatieve bias, maar geen acute dreigingen voor de markt. De account heeft een verliesreeks van 4 trades en een lage win-rate (25%), dus selectiviteit is cruciaal.",
+        "report_markdown": "# Hyperliquid Trading Agent - cyclusrapport\n\n**Tijd:** 2026-12-06T12:45:04.274593+00:00 | **Modus:** paper | **Model:** mistral-medium-latest | **Profiel:** balanced | **Cyclus:** 491\n\n## Markt\n\n| Coin | Prijs | 24u | Trend | RSI | Funding | Max lev |\n|---|---|---|---|---|---|---|\n| BTC | 47.174 | +10.87% | stijgend | 92.9 | 1.25e-05 | 40 |\n| ETH | 1.450 | +8.71% | stijgend | 84.5 | 1.25e-05 | 25 |\n| HYPE | 63,09 | +11.06% | stijgend | 77.5 | 1.25e-05 | 10 |\n| SOL | 61,90 | +11.54% | stijgend | 88.0 | 1.25e-05 | 20 |\n\n**Dynamisch universum deze cyclus:** HYPE (gekozen op hoogste 24u USD-volume, memecoins uitgesloten)\n\n## Regimes (v5)\n\n| Coin | Regime | Trend | Vol | Vol-ratio | 6-bar |\n|---|---|---|---|---|---|\n| BTC | **CALM** | up | 0.79% | 1.753 | 4.462% |\n| ETH | **CALM** | up | 0.609% | 1.256 | 2.913% |\n| HYPE | **CALM** | up | 0.533% | 0.743 | 1.41% |\n| SOL | **CALM** | up | 0.628% | 1.385 | 2.776% |\n\n## Sentiment\n\nFear & Greed Index: **8/100** (Extreme Fear), 1d -1,00, 7d -3,00.\n\n## Nieuws (laatste ~48 uur)\n\nSamenvatting: **neutraal** (gem. score -0.2, 1 positief / 3 negatief / 6 neutraal).\n\n| Kop | Bron | Sentiment |\n|---|---|---|\n| AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI | decrypt | neutraal |\n| Meta has cut 1.5M teen accounts following Australia social media ban: Reuters | cointelegraph | negatief |\n| OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat | cointelegraph | neutraal |\n| Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat | coindesk | neutraal |\n| Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP | decrypt | neutraal |\n| Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar | coindesk | neutraal |\n| If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know | decrypt | negatief |\n| Here’s what happened in crypto today | cointelegraph | neutraal |\n| FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns | coindesk | negatief |\n| Binance announces post-quantum upgrade for blockchain security | cointelegraph | positief |\n\n## Account (paper)\n\n- **Vrije balans:** 992,84 USD | **Equity:** 992,84 USD | **Dagresultaat:** -0.07%\n- **Gerealiseerd totaal:** -0,35 USD | **Fees betaald:** 6,81 USD | **Posities open:** 0\n\n## Prestatieverleden (leren van trades)\n\n- **Gesloten trades:** 24 | **Win-rate:** 25% | **Netto resultaat:** -8,78 USD (excl. fees, fees totaal 6,81 USD)\n- **Exits:** 14x model-close, 6x stop-loss, 4x take-profit | verliesreeks nu: 4, langste: 6\n**Lessen voor volgende trades:**\n- Verliesreeks van 4 trades op een rij: wees extra selectief en overweeg een kleinere margin_fraction tot de reeks gebroken is.\n- long-trades hebben tot nu toe netto verlies opgeleverd (9 trades, -1,35 USD): vraag een sterker bevestigd signaal voordat je weer long opent.\n- short-trades hebben tot nu toe netto verlies opgeleverd (15 trades, -7,43 USD): vraag een sterker bevestigd signaal voordat je weer short opent.\n- Win-rate is 25% over 24 trades: verscherp je entry-criteria en wacht op duidelijke bevestiging.\n\n## Shadow-exitladder (Upgrade B, meekijkend)\n\n*R-gebaseerd exit-systeem in test: logt wat de ladder zou doen (BE-lock op +1R, trailing vanaf +2R) zonder iets uit te voeren. Het model ziet deze data bewust niet, zodat de vergelijking zuiver blijft.*\n\n- Nog geen volledig vergeleken trades (30 gejournalaal; de vergelijking vult zich zodra ladder- en echte exit samenkomen).\n- Laatste schaduwevents: track-close HYPE; track-open SOL; track-close SOL\n## Beslissingen\n\n**Marktbeeld:** De markt vertoont een sterke opwaartse trend voor alle coins (BTC +10.87%, ETH +8.71%, HYPE +11.06%, SOL +11.54%) met hoge RSI-waarden (BTC 92.9, ETH 84.5, SOL 88.0), wat duidt op overbought condities. Alle coins zijn geclassificeerd als CALM-regime met opwaartse trend. De Fear & Greed Index staat op 8 (Extreme Fear), wat contrair kan zijn ten opzichte van de sterke prijsstijgingen. Het nieuws is overwegend neutraal met een lichte negatieve bias, maar geen acute dreigingen voor de markt. De account heeft een verliesreeks van 4 trades en een lage win-rate (25%), dus selectiviteit is cruciaal.\n\nGeen nieuwe posities openen in deze cyclus. De RSI-waarden zijn extreem hoog (BTC 92.9, SOL 88.0), wat wijst op overbought condities en een hoge kans op een pullback of correctie. Hoewel de trend opwaarts is (CALM-regime), is de risico-beloningverhouding ongunstig voor nieuwe entries op dit moment: de prijs bevindt zich ver boven de SMA20 en SMA50, en er is geen duidelijke pullback naar steunniveaus (bv. SMA20) waar een trend-following entry veilig kan worden genomen. Bovendien is de win-rate laag (25%) en is er een actieve verliesreeks van 4 trades, wat vraagt om extra voorzichtigheid. De engine zal bij een verliesreeks van 3+ de marge-limiet halveren, dus het is verstandig om af te wachten tot de markt een betere entry biedt (bv. pullback naar SMA20 met bevestigde trend).\n\n**Uitgevoerd door de engine:**\n\n- geen acties deze cyclus\n\n**Belangrijkste risico's:**\n\n- Overbought condities (RSI > 80 voor ETH, SOL, HYPE; RSI 92.9 voor BTC) vergroten de kans op een correctie.\n- Extreme Fear (8/100) kan leiden tot paniekverkopen, wat de opwaartse trend tijdelijk kan doorbreken.\n- Geen duidelijke pullback naar steunniveaus (SMA20) voor trend-following entries in CALM-regime.\n- Verliesreeks van 4 trades en lage win-rate (25%) vragen om strenge selectiviteit.\n- Hoge volatiliteit in de afgelopen 24u (BTC +10.87%) kan leiden tot snelle omkeringen.\n\n---\n*Paper-simulatie op basis van publieke Hyperliquid-data. Geen financieel advies; heuristische liquidatie- en fee-benadering, geen funding-simulatie.*"
       }
     }
   ]
